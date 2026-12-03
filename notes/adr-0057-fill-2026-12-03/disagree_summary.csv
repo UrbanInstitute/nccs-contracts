@@ -1,0 +1,51 @@
+year,form,returns,returns_filled,filled_found_in_originals,cells_two_copies,cells_disagree,returns_with_disagreement,top_columns
+1987,990combined,31454,0,0,0,0,0,""
+1987,990pf,1452,0,0,0,0,0,""
+1988,990combined,51571,2144,2144,72516,1645,1574,program_service_revenue=1539 gross_receipts_public_use=33 total_assets_eoy=7 gross_receipts_total=6
+1988,990pf,4249,0,0,0,0,0,""
+1989,990combined,223024,6223,6223,214518,5839,4765,program_service_revenue=4583 gross_receipts_public_use=160 total_revenue=105 gross_receipts_total=96
+1989,990pf,32273,0,0,0,0,0,""
+1990,990combined,291121,8465,8465,288741,11325,7195,program_service_revenue=6963 total_revenue=371 total_assets_eoy=369 gross_receipts_total=368
+1990,990pf,37932,1061,1061,48524,1463,595,total_liabilities_eoy=558 investments_corp_bonds=218 total_investments_securities=72 investments_corp_stock=61
+1991,990combined,299736,21182,21182,854623,1589,361,gross_receipts_public_use=290 total_assets_eoy=110 total_net_assets_eoy=109 gross_receipts=108
+1991,990pf,39555,912,912,41040,670,56,total_expenses_col_a=55 excess_revenue_over_expenses=55 total_revenue_col_a=52 total_expenses_col_d=50
+1992,990combined,297710,14109,14109,566627,893,227,gross_receipts_public_use=183 subsection_cd=60 total_net_assets_eoy=54 total_assets_eoy=54
+1992,990pf,40230,8,8,360,0,0,""
+1993,990combined,302589,7132,7132,284198,2448,323,gross_receipts_public_use=309 total_assets_eoy=174 total_net_assets_eoy=173 total_assets_boy=172
+1993,990pf,10897,157,157,7693,14,1,liquidated_terminated_cd=1 contributions_received=1 interest_savings_excluded=1 gross_profit=1
+1994,990combined,307252,167,167,5645,235,138,gross_receipts_public_use=136 subsection_cd=21 total_assets_boy=12 total_assets_eoy=12
+1994,990pf,38602,434,434,21548,899,65,total_expenses_col_a=60 excess_revenue_over_expenses=60 total_revenue_col_a=58 total_expenses_col_d=58
+1995,990combined,318993,225,225,7400,520,196,gross_receipts_public_use=192 subsection_cd=59 total_assets_eoy=29 total_assets_boy=25
+1995,990pf,45220,1064,1064,53506,218,39,excise_tax_net_investment_income=14 total_revenue_col_a=12 total_expenses_col_a=12 excess_revenue_over_expenses=12
+1996,990combined,320322,312,312,14935,1154,270,gross_receipts_public_use=212 subsection_cd=99 total_assets_eoy=60 total_net_assets_eoy=53
+1996,990pf,48165,3561,3561,177507,1001,155,excise_tax_net_investment_income=68 excess_revenue_over_expenses=61 minimum_investment_return=61 total_revenue_col_a=60
+1997,990combined,286512,141,141,8089,958,115,total_assets_boy=58 total_assets_eoy=55 total_net_assets_eoy=50 total_net_assets_boy=50
+1997,990pf,52381,1471,1471,73411,1215,100,fair_mkt_value_total_assets_eoy=83 total_assets_eoy=82 total_revenue_col_a=77 total_expenses_col_a=77
+1998,990combined,310492,52,52,2594,427,35,total_assets_boy=30 gross_income_interest_sec170=29 total_net_assets_boy=27 gross_receipts_total=24
+1998,990pf,58651,0,0,0,0,0,""
+1999,990combined,328886,25,25,569,74,6,total_support_sec170=5 investment_income=4 total_net_assets_eoy=4 total_assets_boy=4
+1999,990pf,57006,2,2,224,0,0,""
+2000,990combined,330400,11,11,859,11,4,land_bldg_equip_boy=3 noninterest_cash_eoy=2 land_bldg_equip_eoy=2 other_assets_eoy=2
+2000,990pf,63244,1420,1420,163153,0,0,""
+2001,990combined,344166,22,22,1675,29,11,land_bldg_equip_boy=7 noninterest_cash_eoy=5 investments_eoy=4 land_bldg_equip_eoy=4
+2001,990pf,64495,3819,3819,435661,309,11,total_revenue_col_a=11 contributions_paid=10 total_expenses_col_a=10 excess_revenue_over_expenses=10
+2002,990combined,349522,22,22,1643,5,3,land_bldg_equip_boy=2 noninterest_cash_eoy=1 land_bldg_equip_eoy=1 other_assets_eoy=1
+2002,990pf,69205,1859,1859,211905,186,7,total_revenue_col_a=7 total_expenses_col_a=7 excess_revenue_over_expenses=7 net_investment_income=7
+2003,990combined,370550,1403,1403,111189,912,394,land_bldg_equip_eoy=208 public_support_sec170=147 unrestricted_net_assets_eoy=126 temporarily_restricted_net_assets_eoy=82
+2003,990pf,73279,0,0,0,0,0,""
+2004,990combined,382647,3834,3834,306538,5521,2065,public_support_sec170=1196 unrestricted_net_assets_eoy=1123 temporarily_restricted_net_assets_eoy=837 land_bldg_equip_boy=376
+2004,990pf,75460,4,4,453,25,4,excess_revenue_over_expenses=3 total_assets_eoy=3 fair_mkt_value_total_assets_eoy=3 adjusted_net_income_curr_yr=3
+2005,990combined,392895,5846,5846,427558,3350,1235,unrestricted_net_assets_eoy=573 public_support_sec170=538 temporarily_restricted_net_assets_eoy=472 noninterest_cash_eoy=277
+2005,990pf,79869,61,61,6709,245,35,adjusted_net_income_4yr_total=16 excess_revenue_over_expenses=13 fair_mkt_value_total_assets_eoy=13 adjusted_net_income_curr_yr=13
+2006,990combined,404123,12234,12234,869086,1190,1083,land_bldg_equip_eoy=746 total_assets_eoy=258 accounting_period=27 noninterest_cash_eoy=23
+2006,990pf,78776,19,19,2051,42,5,value_assets_curr_yr=3 adjusted_net_income_curr_yr=3 value_assets_4yr_total=3 adjusted_net_income_4yr_total=3
+2007,990combined,421002,3707,3707,270815,707,561,land_bldg_equip_eoy=429 total_assets_eoy=77 accounting_period=35 noninterest_cash_eoy=32
+2007,990pf,81439,10,10,1107,0,0,""
+2008,990combined,422927,13354,13354,999973,12462,6742,land_bldg_equip_boy=2720 public_support_sec170=2496 membership_dues_assessments_sec170=1900 unrestricted_net_assets_eoy=1842
+2008,990pf,85009,9,9,989,4,2,total_assets_eoy=1 fair_mkt_value_total_assets_eoy=1 total_operating_admin_expenses_col_b=1 balance_due_or_overpayment=1
+2009,990combined,428116,50294,50294,3639079,63249,31232,membership_dues_assessments_sec170=12653 land_bldg_equip_boy=9782 public_support_sec170=9570 unrestricted_net_assets_eoy=6137
+2009,990pf,90770,26,26,2886,0,0,""
+2010,990combined,428833,58863,58863,3481024,50852,28701,public_support_sec170=8961 program_service_revenue=8804 membership_dues_assessments_sec170=7506 land_bldg_equip_boy=5758
+2010,990pf,92160,0,0,0,0,0,""
+2011,990combined,435780,16804,16804,846070,8332,6625,program_service_revenue=4343 public_support_sec170=2100 public_support_subtotal_sec170=1440 total_revenue=449
+2011,990pf,88436,0,0,0,0,0,""
