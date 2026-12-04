@@ -149,7 +149,7 @@ repeats, and `sector-in-brief-data` reads them.
 - The ADR 0056 rewrite of the harmonized files inherits clean rows with
   no logic of its own.
 - A kept row can hold values from more than one NCCS file. Where two
-  copies of a return both have a value, they agree in 98.7 percent of
+  copies of a return both have a value, they agree in 98.8 percent of
   cases (13.1 million of 13.3 million pairs of values). So most filled
   rows are consistent with their older copy. This measures agreement
   between copies; it does not show that the parts of a filled row add
@@ -255,8 +255,9 @@ unless both folders are finished and intact. The merged panel was not uploaded o
 copies in `_superseded-2026-11/` are made once, from the files
 published now.
 
-**Evidence.** The scripts and the tables of counts behind the numbers
-in this amendment are in `notes/adr-0057-fill-2026-12-03/`.
+**Evidence.** The tables of counts behind the numbers in this
+amendment are in `notes/adr-0057-fill-2026-12-03/`. The README there
+says how each count was made.
 
 ## Outcome
 
