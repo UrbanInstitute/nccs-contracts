@@ -52,8 +52,10 @@ s3:
   #   core_{tax_year}_{form}_dictionary.csv  — column metadata
   #   core_{tax_year}_{form}_quality.html    — validation report
 
-# ADR 0057 (Proposed 2026-11-09): the pre-2012 input is being corrected
-# (one row per return, newest NCCS file wins). Row counts here are unchanged, since
+# ADR 0057 (Accepted 2026-11-10, amended 2026-12-03): the pre-2012 input is
+# being corrected (one row per return; the newest NCCS file's copy is kept and
+# its blank values are filled from older copies). The upload runs the check
+# in nccs-data-core R/14_filled_values_check.R first (Decision 7). Row counts here are unchanged, since
 # deduplication already occurs in the merged CORE panel data engineering code
 # (R/04_legacy_merge.R dedupe_side);
 # values can change where repeated copies disagreed. Before the republish the

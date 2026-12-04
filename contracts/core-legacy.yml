@@ -39,15 +39,23 @@ s3:
   # are narrower than the modern pipeline's. Verify exact tax-year
   # × form coverage during S3 spot-check.
 
-# ADR 0057 (Proposed 2026-11-09; NOT yet republished): one row per return.
+# ADR 0057 (Accepted 2026-11-10, amended 2026-12-03): one row per return.
+# Published 2026-11-24 with the first form of the rule; the second upload,
+# with blank values filled, is pending.
 one_row_is:
   description: one return (ein + tax_period), once per year file
-  unique_key: [ein, tax_period]   # rows with no tax_period excepted
-  rule: when a return sits in more than one yearly NCCS file, the copy from the newest file is kept
+  unique_key: [ein, tax_period]   # rows with a blank ein or tax_period excepted; they are all kept
+  rule: when a return sits in more than one yearly NCCS file, the copy from the newest file is kept, and a value that is blank there is taken from the next newest copy that has one
+  blank_means: an empty cell or text of length zero; in the CSV files the two letters NA are read as blank too
+  same_file_year: of two copies from the same NCCS file year, the copy read first is kept (files are read in name order)
+  never_filled: [source_file_year, source_subsection_class]   # they describe the kept row
+  not_filled_when_revenue_is_from_a_2011_file: [membership_dues_assessments_sec170]   # the 2011 NCCS files count dues inside program_service_revenue
+  upload_check: nccs-data-core R/14_filled_values_check.R stops an upload that would remove a published return or blank a published value, and checks each parquet file against its CSV file (ADR 0057 Decision 7)
   where_enforced: nccs-data-core R/transforms/repeated_returns.R, in the legacy harmonize step
   added_column: source_file_year   # year of the NCCS file the row came from
   before_the_fix: "2005: 490,488 rows, 97,593 repeating ein + tax_period (charities part 60,293, of which 43,729 identical in every value)"
   before_copy: processed_legacy/core/_superseded-2026-11/   # written once before the republish, own manifest, retained indefinitely (ADR 0057 Decision 5)
+  second_before_copy: processed_legacy/core/_superseded-2026-12/   # the files published 2026-11-24, copied before the second upload (maintainer decision 2026-12-03), retained indefinitely
 
 cadence:
   type: on-change
