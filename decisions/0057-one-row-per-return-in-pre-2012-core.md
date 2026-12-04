@@ -89,31 +89,53 @@ repeats, and `sector-in-brief-data` reads them.
    The merged rebuild's acceptance evidence includes, per year, the
    count of rows whose values changed and which columns changed most,
    taken from the before copy; the release note reports them.
-7. **No upload may lose what is published.** Two things happen before
-   any upload to `processed_legacy/core/` or `processed_merged/core/`.
-   - The builder compares the rebuilt files with the published files:
-     rows, returns, and the number of filled values in every column,
-     before and after. The request for the maintainer's go-ahead shows
-     that table (operating rule 1).
-   - The upload itself runs a narrower check
-     (`R/14_filled_values_check.R` in `nccs-data-core`). The check
-     lists losses only; it does not make the table above. It sends
-     nothing when a published return is absent from the rebuilt file,
-     or a published value is blank there. A published row with a blank
-     `ein` or `tax_period` must be in the rebuilt file unchanged. Each
-     parquet file must hold, row by row, what its CSV file holds.
-   - A loss that is correct is recorded with its reason in
-     `data/lookups/reviewed_filled_value_losses.csv`, in a reviewed
-     pull request. A recorded row holds a count, a code made from the
-     list of affected returns, and the sha256 of the published file. For
-     rows with a blank `ein` or `tax_period`, the code is made from the
-     whole content of each lost row. So a recorded row covers those
-     returns or rows in that one published file, and nothing else.
-   - This check adds to Decision 5 and Decision 6. The copies are still
-     made and verified first, and the counts of changed values are
-     still reported.
-   - This check does not yet run on the upload of the current CORE
-     files (2012 onward). `BACKLOG.md` row 9j tracks that.
+7. **No upload may blank a value that is published.** This applies to
+   every upload to `processed_legacy/core/` and `processed_merged/core/`.
+   Two checks protect the published values.
+
+   **Check 1: a person compares the files before asking to upload.**
+   Whoever rebuilt the files compares them with the published files and
+   makes a table. The table has three counts, before and after: rows,
+   returns, and filled values in each column. That person puts the table
+   in the request for the maintainer's go-ahead (operating rule 1).
+
+   **Check 2: the upload compares the files again and stops on any
+   loss.** The code is `R/14_filled_values_check.R` in `nccs-data-core`.
+   The upload sends nothing in any of these four cases.
+   - A return in a published file is not in the rebuilt file.
+   - A value is filled in a published file and blank in the rebuilt
+     file.
+   - A published row with a blank `ein` or `tax_period` is not in the
+     rebuilt file exactly as published. Such a row cannot be matched to
+     a return, so the check compares the whole row.
+   - A parquet file and the CSV file beside it hold different values on
+     some row.
+
+   Check 2 does not replace check 1. It reports losses only and does not
+   make the table.
+
+   **When a loss is correct.** A loss can be right. One example is a
+   return that moved to the year file of its corrected period. A person
+   then records the loss, with the reason, as one row in
+   `data/lookups/reviewed_filled_value_losses.csv`, in a reviewed pull
+   request. Check 2 allows that loss and no other, because each recorded
+   row names four things:
+   - the published file, by its sha256;
+   - the column;
+   - the number of values lost;
+   - a code computed from the list of the returns that lose the value.
+     For rows with a blank `ein` or `tax_period`, the code is computed
+     from the whole content of each lost row.
+
+   If the published file changes, or other returns lose the value, the
+   recorded row no longer matches and the upload stops.
+
+   **How this fits with the other decisions.** Check 2 adds to Decision 5
+   and Decision 6. The builder still makes and verifies the copies
+   first, and still reports the counts of changed values.
+
+   **Not covered yet.** Check 2 does not run on the upload of the current
+   CORE files (2012 onward). `BACKLOG.md` row 9j tracks that.
 
 ## Consequences
 
