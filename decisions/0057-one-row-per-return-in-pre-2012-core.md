@@ -193,7 +193,9 @@ values, and they are safe in
 **Why the upload did not stop.** The comparison before the 2026-11-24
 upload counted rows and returns only. Both were right. A count of
 filled values per column, which operating rule 1 requires, was not
-made. Decision 7 makes that count part of the upload itself.
+made. Decision 7 requires that count before every request for the
+maintainer's go-ahead, and adds a check inside the upload that stops it
+when a published value would go blank.
 
 **The membership dues exception.** 12,890 returns have dues above zero
 in an older copy and a 2011 file as the latest copy. For every one of
