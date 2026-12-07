@@ -1,0 +1,331 @@
+file_group,year,cause,values
+501c3-pc,2012,1 old value is spaces only,237
+501c3-pc,2012,2 old value is zero,515658
+501c3-pc,2012,3 old value is a damaged number,286487
+501c3-pc,2012,"4 real value, replacement has no value in this column for any return of this form",279047
+501c3-pc,2013,1 old value is spaces only,309
+501c3-pc,2013,2 old value is zero,553904
+501c3-pc,2013,3 old value is a damaged number,292090
+501c3-pc,2013,"4 real value, replacement has no value in this column for any return of this form",291696
+501c3-pc,2014,1 old value is spaces only,451
+501c3-pc,2014,2 old value is zero,894777
+501c3-pc,2014,"4 real value, replacement has no value in this column for any return of this form",302610
+501c3-pc,2015,1 old value is spaces only,1042
+501c3-pc,2015,2 old value is zero,941097
+501c3-pc,2015,"4 real value, replacement has no value in this column for any return of this form",316962
+501c3-pc,2016,1 old value is spaces only,2867
+501c3-pc,2016,2 old value is zero,954909
+501c3-pc,2016,"4 real value, replacement has no value in this column for any return of this form",317708
+501c3-pc,2017,1 old value is spaces only,8736
+501c3-pc,2017,2 old value is zero,1043693
+501c3-pc,2017,"4 real value, replacement has no value in this column for any return of this form",335199
+501c3-pc,2018,1 old value is spaces only,32662
+501c3-pc,2018,2 old value is zero,1233122
+501c3-pc,2018,"4 real value, replacement has no value in this column for any return of this form",346347
+501c3-pc,2019,1 old value is spaces only,144593
+501c3-pc,2019,2 old value is zero,1928665
+501c3-pc,2019,"4 real value, replacement has no value in this column for any return of this form",362141
+501c3-pc,2020,1 old value is spaces only,197867
+501c3-pc,2020,2 old value is zero,2234758
+501c3-pc,2020,"4 real value, replacement has no value in this column for any return of this form",120704
+501c3-pc,2021,1 old value is spaces only,3810801
+501c3-pc,2021,2 old value is zero,1971725
+501c3-pc,2021,"4 real value, replacement has no value in this column for any return of this form",74211
+501c3-pc,2022,1 old value is spaces only,491664
+501c3-pc,2022,2 old value is zero,1539733
+501c3-pc,2022,"4 real value, replacement has no value in this column for any return of this form",6199
+501c3-pc,2023,2 old value is zero,167622
+501c3-pz,1989,2 old value is zero,2843353
+501c3-pz,1989,"4 real value, replacement has no value in this column for any return of this form",107732
+501c3-pz,1990,1 old value is spaces only,3052
+501c3-pz,1990,2 old value is zero,3106690
+501c3-pz,1990,"4 real value, replacement has no value in this column for any return of this form",117813
+501c3-pz,1991,1 old value is spaces only,2324
+501c3-pz,1991,2 old value is zero,3256822
+501c3-pz,1991,"4 real value, replacement has no value in this column for any return of this form",125328
+501c3-pz,1992,1 old value is spaces only,1593
+501c3-pz,1992,2 old value is zero,3419262
+501c3-pz,1992,"4 real value, replacement has no value in this column for any return of this form",132424
+501c3-pz,1993,1 old value is spaces only,882
+501c3-pz,1993,2 old value is zero,3515489
+501c3-pz,1993,"4 real value, replacement has no value in this column for any return of this form",136919
+501c3-pz,1994,2 old value is zero,3661604
+501c3-pz,1994,"4 real value, replacement has no value in this column for any return of this form",142943
+501c3-pz,1995,2 old value is zero,3808770
+501c3-pz,1995,3 old value is a damaged number,12170
+501c3-pz,1995,"4 real value, replacement has no value in this column for any return of this form",154557
+501c3-pz,1996,2 old value is zero,3786813
+501c3-pz,1996,3 old value is a damaged number,62226
+501c3-pz,1996,"4 real value, replacement has no value in this column for any return of this form",174825
+501c3-pz,1996,"5 real value, column filled for other returns of this form",409
+501c3-pz,1997,2 old value is zero,2158915
+501c3-pz,1997,3 old value is a damaged number,141183
+501c3-pz,1997,"4 real value, replacement has no value in this column for any return of this form",224176
+501c3-pz,1997,"5 real value, column filled for other returns of this form",362
+501c3-pz,1998,1 old value is spaces only,154753
+501c3-pz,1998,2 old value is zero,2735117
+501c3-pz,1998,3 old value is a damaged number,234292
+501c3-pz,1998,"4 real value, replacement has no value in this column for any return of this form",431744
+501c3-pz,1998,"5 real value, column filled for other returns of this form",2087
+501c3-pz,1999,1 old value is spaces only,25195
+501c3-pz,1999,2 old value is zero,668672
+501c3-pz,1999,3 old value is a damaged number,52600
+501c3-pz,1999,"4 real value, replacement has no value in this column for any return of this form",102644
+501c3-pz,1999,"5 real value, column filled for other returns of this form",12857
+501c3-pz,2000,2 old value is zero,1724672
+501c3-pz,2000,3 old value is a damaged number,142301
+501c3-pz,2000,"4 real value, replacement has no value in this column for any return of this form",375863
+501c3-pz,2001,2 old value is zero,1767423
+501c3-pz,2001,3 old value is a damaged number,144307
+501c3-pz,2001,"4 real value, replacement has no value in this column for any return of this form",383804
+501c3-pz,2002,2 old value is zero,1980727
+501c3-pz,2002,3 old value is a damaged number,159399
+501c3-pz,2002,"4 real value, replacement has no value in this column for any return of this form",425439
+501c3-pz,2003,2 old value is zero,2090698
+501c3-pz,2003,3 old value is a damaged number,167358
+501c3-pz,2003,"4 real value, replacement has no value in this column for any return of this form",441266
+501c3-pz,2004,1 old value is spaces only,1
+501c3-pz,2004,2 old value is zero,2335296
+501c3-pz,2004,3 old value is a damaged number,175585
+501c3-pz,2004,"4 real value, replacement has no value in this column for any return of this form",464678
+501c3-pz,2005,1 old value is spaces only,9
+501c3-pz,2005,2 old value is zero,2527296
+501c3-pz,2005,3 old value is a damaged number,183247
+501c3-pz,2005,"4 real value, replacement has no value in this column for any return of this form",487762
+501c3-pz,2006,1 old value is spaces only,11
+501c3-pz,2006,2 old value is zero,2673043
+501c3-pz,2006,3 old value is a damaged number,186834
+501c3-pz,2006,"4 real value, replacement has no value in this column for any return of this form",502700
+501c3-pz,2007,2 old value is zero,3065472
+501c3-pz,2007,3 old value is a damaged number,203960
+501c3-pz,2007,"4 real value, replacement has no value in this column for any return of this form",553194
+501c3-pz,2008,2 old value is zero,2978958
+501c3-pz,2008,3 old value is a damaged number,259895
+501c3-pz,2008,"4 real value, replacement has no value in this column for any return of this form",438511
+501c3-pz,2009,1 old value is spaces only,1
+501c3-pz,2009,2 old value is zero,3208381
+501c3-pz,2009,3 old value is a damaged number,280855
+501c3-pz,2009,"4 real value, replacement has no value in this column for any return of this form",495844
+501c3-pz,2009,"5 real value, column filled for other returns of this form",676
+501c3-pz,2010,2 old value is zero,3579645
+501c3-pz,2010,3 old value is a damaged number,290161
+501c3-pz,2010,"4 real value, replacement has no value in this column for any return of this form",621942
+501c3-pz,2010,"5 real value, column filled for other returns of this form",800
+501c3-pz,2011,1 old value is spaces only,65
+501c3-pz,2011,2 old value is zero,6154272
+501c3-pz,2011,3 old value is a damaged number,248628
+501c3-pz,2011,"4 real value, replacement has no value in this column for any return of this form",573222
+501c3-pz,2012,1 old value is spaces only,6760376
+501c3-pz,2012,2 old value is zero,6178910
+501c3-pz,2012,3 old value is a damaged number,1388493
+501c3-pz,2012,"4 real value, replacement has no value in this column for any return of this form",686898
+501c3-pz,2013,1 old value is spaces only,7131761
+501c3-pz,2013,2 old value is zero,6574060
+501c3-pz,2013,3 old value is a damaged number,1989727
+501c3-pz,2013,"4 real value, replacement has no value in this column for any return of this form",799458
+501c3-pz,2014,1 old value is spaces only,7517375
+501c3-pz,2014,2 old value is zero,8094621
+501c3-pz,2014,3 old value is a damaged number,1366440
+501c3-pz,2014,"4 real value, replacement has no value in this column for any return of this form",723210
+501c3-pz,2015,1 old value is spaces only,7981591
+501c3-pz,2015,2 old value is zero,8587518
+501c3-pz,2015,3 old value is a damaged number,1428020
+501c3-pz,2015,"4 real value, replacement has no value in this column for any return of this form",760868
+501c3-pz,2016,1 old value is spaces only,8053382
+501c3-pz,2016,2 old value is zero,8671092
+501c3-pz,2016,3 old value is a damaged number,1439465
+501c3-pz,2016,"4 real value, replacement has no value in this column for any return of this form",760733
+501c3-pz,2017,1 old value is spaces only,8583296
+501c3-pz,2017,2 old value is zero,9326493
+501c3-pz,2017,3 old value is a damaged number,1485785
+501c3-pz,2017,"4 real value, replacement has no value in this column for any return of this form",792463
+501c3-pz,2018,1 old value is spaces only,9446253
+501c3-pz,2018,2 old value is zero,10483112
+501c3-pz,2018,3 old value is a damaged number,1538643
+501c3-pz,2018,"4 real value, replacement has no value in this column for any return of this form",829091
+501c3-pz,2019,1 old value is spaces only,11334863
+501c3-pz,2019,2 old value is zero,13808577
+501c3-pz,2019,3 old value is a damaged number,1275614
+501c3-pz,2019,"4 real value, replacement has no value in this column for any return of this form",845758
+501c3-pz,2020,1 old value is spaces only,10980438
+501c3-pz,2020,2 old value is zero,15665254
+501c3-pz,2020,3 old value is a damaged number,46144
+501c3-pz,2020,"4 real value, replacement has no value in this column for any return of this form",414612
+501c3-pz,2021,1 old value is spaces only,8265843
+501c3-pz,2021,2 old value is zero,14727651
+501c3-pz,2021,3 old value is a damaged number,25893
+501c3-pz,2021,"4 real value, replacement has no value in this column for any return of this form",236139
+501c3-pz,2022,1 old value is spaces only,1117517
+501c3-pz,2022,2 old value is zero,13951227
+501c3-pz,2022,3 old value is a damaged number,4579
+501c3-pz,2022,"4 real value, replacement has no value in this column for any return of this form",30425
+501c3-pz,2023,2 old value is zero,2008308
+501ce-pc,2012,1 old value is spaces only,156
+501ce-pc,2012,2 old value is zero,245972
+501ce-pc,2012,3 old value is a damaged number,130512
+501ce-pc,2012,"4 real value, replacement has no value in this column for any return of this form",74474
+501ce-pc,2013,1 old value is spaces only,154
+501ce-pc,2013,2 old value is zero,254184
+501ce-pc,2013,3 old value is a damaged number,130266
+501ce-pc,2013,"4 real value, replacement has no value in this column for any return of this form",75495
+501ce-pc,2014,1 old value is spaces only,301
+501ce-pc,2014,2 old value is zero,365193
+501ce-pc,2014,"4 real value, replacement has no value in this column for any return of this form",78938
+501ce-pc,2015,1 old value is spaces only,383
+501ce-pc,2015,2 old value is zero,374548
+501ce-pc,2015,"4 real value, replacement has no value in this column for any return of this form",80890
+501ce-pc,2016,1 old value is spaces only,867
+501ce-pc,2016,2 old value is zero,373087
+501ce-pc,2016,"4 real value, replacement has no value in this column for any return of this form",80416
+501ce-pc,2017,1 old value is spaces only,2584
+501ce-pc,2017,2 old value is zero,393368
+501ce-pc,2017,"4 real value, replacement has no value in this column for any return of this form",83410
+501ce-pc,2018,1 old value is spaces only,10267
+501ce-pc,2018,2 old value is zero,435997
+501ce-pc,2018,"4 real value, replacement has no value in this column for any return of this form",85844
+501ce-pc,2019,1 old value is spaces only,40929
+501ce-pc,2019,2 old value is zero,550749
+501ce-pc,2019,"4 real value, replacement has no value in this column for any return of this form",88844
+501ce-pc,2020,1 old value is spaces only,73777
+501ce-pc,2020,2 old value is zero,598358
+501ce-pc,2020,"4 real value, replacement has no value in this column for any return of this form",48199
+501ce-pc,2021,1 old value is spaces only,1435513
+501ce-pc,2021,2 old value is zero,494261
+501ce-pc,2021,"4 real value, replacement has no value in this column for any return of this form",25970
+501ce-pc,2022,1 old value is spaces only,263543
+501ce-pc,2022,2 old value is zero,381721
+501ce-pc,2022,"4 real value, replacement has no value in this column for any return of this form",3385
+501ce-pc,2023,2 old value is zero,58085
+501ce-pz,1989,2 old value is zero,3361788
+501ce-pz,1989,3 old value is a damaged number,131620
+501ce-pz,1989,"4 real value, replacement has no value in this column for any return of this form",183541
+501ce-pz,1989,"5 real value, column filled for other returns of this form",37
+501ce-pz,1990,2 old value is zero,3420184
+501ce-pz,1990,3 old value is a damaged number,132008
+501ce-pz,1990,"4 real value, replacement has no value in this column for any return of this form",189461
+501ce-pz,1990,"5 real value, column filled for other returns of this form",37
+501ce-pz,1991,2 old value is zero,3194662
+501ce-pz,1991,3 old value is a damaged number,132798
+501ce-pz,1991,"4 real value, replacement has no value in this column for any return of this form",186513
+501ce-pz,1991,"5 real value, column filled for other returns of this form",12105
+501ce-pz,1992,2 old value is zero,2863585
+501ce-pz,1992,3 old value is a damaged number,133381
+501ce-pz,1992,"4 real value, replacement has no value in this column for any return of this form",168819
+501ce-pz,1992,"5 real value, column filled for other returns of this form",14263
+501ce-pz,1993,2 old value is zero,2708977
+501ce-pz,1993,3 old value is a damaged number,130242
+501ce-pz,1993,"4 real value, replacement has no value in this column for any return of this form",167684
+501ce-pz,1993,"5 real value, column filled for other returns of this form",77210
+501ce-pz,1994,2 old value is zero,2729406
+501ce-pz,1994,3 old value is a damaged number,131395
+501ce-pz,1994,"4 real value, replacement has no value in this column for any return of this form",168544
+501ce-pz,1994,"5 real value, column filled for other returns of this form",12533
+501ce-pz,1995,2 old value is zero,2535191
+501ce-pz,1995,3 old value is a damaged number,136479
+501ce-pz,1995,"4 real value, replacement has no value in this column for any return of this form",158977
+501ce-pz,1995,"5 real value, column filled for other returns of this form",12840
+501ce-pz,1996,2 old value is zero,2482314
+501ce-pz,1996,3 old value is a damaged number,142299
+501ce-pz,1996,"4 real value, replacement has no value in this column for any return of this form",158620
+501ce-pz,1996,"5 real value, column filled for other returns of this form",13166
+501ce-pz,1997,2 old value is zero,927940
+501ce-pz,1997,3 old value is a damaged number,192540
+501ce-pz,1997,"4 real value, replacement has no value in this column for any return of this form",129355
+501ce-pz,1997,"5 real value, column filled for other returns of this form",18
+501ce-pz,1998,2 old value is zero,1425260
+501ce-pz,1998,3 old value is a damaged number,293574
+501ce-pz,1998,"4 real value, replacement has no value in this column for any return of this form",179421
+501ce-pz,1998,"5 real value, column filled for other returns of this form",14691
+501ce-pz,1999,2 old value is zero,1318543
+501ce-pz,1999,3 old value is a damaged number,267684
+501ce-pz,1999,"4 real value, replacement has no value in this column for any return of this form",165808
+501ce-pz,1999,"5 real value, column filled for other returns of this form",14642
+501ce-pz,2000,2 old value is zero,984680
+501ce-pz,2000,3 old value is a damaged number,13968
+501ce-pz,2000,"4 real value, replacement has no value in this column for any return of this form",201255
+501ce-pz,2001,2 old value is zero,1063133
+501ce-pz,2001,3 old value is a damaged number,18438
+501ce-pz,2001,"4 real value, replacement has no value in this column for any return of this form",215950
+501ce-pz,2002,2 old value is zero,959263
+501ce-pz,2002,3 old value is a damaged number,85161
+501ce-pz,2002,"4 real value, replacement has no value in this column for any return of this form",208675
+501ce-pz,2003,2 old value is zero,970465
+501ce-pz,2003,3 old value is a damaged number,86570
+501ce-pz,2003,"4 real value, replacement has no value in this column for any return of this form",209860
+501ce-pz,2004,2 old value is zero,968241
+501ce-pz,2004,3 old value is a damaged number,86035
+501ce-pz,2004,"4 real value, replacement has no value in this column for any return of this form",207658
+501ce-pz,2005,1 old value is spaces only,11
+501ce-pz,2005,2 old value is zero,968638
+501ce-pz,2005,3 old value is a damaged number,86188
+501ce-pz,2005,"4 real value, replacement has no value in this column for any return of this form",207168
+501ce-pz,2006,1 old value is spaces only,20
+501ce-pz,2006,2 old value is zero,981047
+501ce-pz,2006,3 old value is a damaged number,87295
+501ce-pz,2006,"4 real value, replacement has no value in this column for any return of this form",209117
+501ce-pz,2007,1 old value is spaces only,16
+501ce-pz,2007,2 old value is zero,1047956
+501ce-pz,2007,3 old value is a damaged number,93513
+501ce-pz,2007,"4 real value, replacement has no value in this column for any return of this form",223417
+501ce-pz,2008,2 old value is zero,1063518
+501ce-pz,2008,3 old value is a damaged number,106441
+501ce-pz,2008,"4 real value, replacement has no value in this column for any return of this form",156983
+501ce-pz,2008,"5 real value, column filled for other returns of this form",51
+501ce-pz,2009,2 old value is zero,1087540
+501ce-pz,2009,3 old value is a damaged number,141574
+501ce-pz,2009,"4 real value, replacement has no value in this column for any return of this form",165072
+501ce-pz,2009,"5 real value, column filled for other returns of this form",1311
+501ce-pz,2010,2 old value is zero,1027542
+501ce-pz,2010,3 old value is a damaged number,127943
+501ce-pz,2010,"4 real value, replacement has no value in this column for any return of this form",154993
+501ce-pz,2010,"5 real value, column filled for other returns of this form",2161
+501ce-pz,2011,1 old value is spaces only,22
+501ce-pz,2011,2 old value is zero,1319714
+501ce-pz,2011,3 old value is a damaged number,78057
+501ce-pz,2011,"4 real value, replacement has no value in this column for any return of this form",161935
+501ce-pz,2012,1 old value is spaces only,2478782
+501ce-pz,2012,2 old value is zero,1690434
+501ce-pz,2012,3 old value is a damaged number,528204
+501ce-pz,2012,"4 real value, replacement has no value in this column for any return of this form",115089
+501ce-pz,2013,1 old value is spaces only,2530157
+501ce-pz,2013,2 old value is zero,1752414
+501ce-pz,2013,3 old value is a damaged number,535329
+501ce-pz,2013,"4 real value, replacement has no value in this column for any return of this form",116095
+501ce-pz,2014,1 old value is spaces only,2581015
+501ce-pz,2014,2 old value is zero,2208027
+501ce-pz,2014,3 old value is a damaged number,542997
+501ce-pz,2014,"4 real value, replacement has no value in this column for any return of this form",112723
+501ce-pz,2015,1 old value is spaces only,2630213
+501ce-pz,2015,2 old value is zero,2257511
+501ce-pz,2015,3 old value is a damaged number,549564
+501ce-pz,2015,"4 real value, replacement has no value in this column for any return of this form",115096
+501ce-pz,2016,1 old value is spaces only,2550472
+501ce-pz,2016,2 old value is zero,2201633
+501ce-pz,2016,3 old value is a damaged number,541705
+501ce-pz,2016,"4 real value, replacement has no value in this column for any return of this form",113406
+501ce-pz,2017,1 old value is spaces only,2693948
+501ce-pz,2017,2 old value is zero,2333084
+501ce-pz,2017,3 old value is a damaged number,549998
+501ce-pz,2017,"4 real value, replacement has no value in this column for any return of this form",118956
+501ce-pz,2018,1 old value is spaces only,2797103
+501ce-pz,2018,2 old value is zero,2389345
+501ce-pz,2018,3 old value is a damaged number,547915
+501ce-pz,2018,"4 real value, replacement has no value in this column for any return of this form",124923
+501ce-pz,2019,1 old value is spaces only,3408625
+501ce-pz,2019,2 old value is zero,2947488
+501ce-pz,2019,3 old value is a damaged number,427830
+501ce-pz,2019,"4 real value, replacement has no value in this column for any return of this form",150272
+501ce-pz,2019,"5 real value, column filled for other returns of this form",1
+501ce-pz,2020,1 old value is spaces only,3304656
+501ce-pz,2020,2 old value is zero,3324539
+501ce-pz,2020,3 old value is a damaged number,15508
+501ce-pz,2020,"4 real value, replacement has no value in this column for any return of this form",132285
+501ce-pz,2021,1 old value is spaces only,2831267
+501ce-pz,2021,2 old value is zero,3062063
+501ce-pz,2021,3 old value is a damaged number,9200
+501ce-pz,2021,"4 real value, replacement has no value in this column for any return of this form",81305
+501ce-pz,2022,1 old value is spaces only,506023
+501ce-pz,2022,2 old value is zero,2807060
+501ce-pz,2022,3 old value is a damaged number,1630
+501ce-pz,2022,"4 real value, replacement has no value in this column for any return of this form",13507
+501ce-pz,2023,2 old value is zero,521443

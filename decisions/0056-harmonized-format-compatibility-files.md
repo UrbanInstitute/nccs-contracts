@@ -392,8 +392,29 @@ nothing is lost.
 
 ## Outcome
 
-Written when the work is done. It will state: the date of the rewrite,
-the list of files replaced with their new sizes and hashes, where the
-copy-aside is, the results of every check in Decision 10 per year, the
-38 returns explained, and the dates of the notices. Until then this
-decision stays Proposed or Executing.
+State on 2026-12-07. This decision stays Executing until the notices in
+Follow-up 5 are sent.
+
+- **Date of the rewrite.** 2026-12-07, 19:22 to 19:55 UTC, from commit
+  `cf84adb` of `nccs-data-core`.
+- **Files.** 197 files replaced or added under `harmonized/core/`: 94
+  yearly CSV files replaced, 94 parquet copies added, 4 all-years
+  parquet files and 4 dictionaries replaced, and the name table
+  `dd/HARMONIZED-COLUMN-MAP.csv` added. Their sizes and sha256 values
+  are in `harmonized/core/_manifest.json`.
+- **Earlier files.** The 102 originals are in
+  `harmonized/core/_superseded-2025-04/`, with a list of their sha256
+  values. Each copy has the name, size and checksum of its original.
+- **Checks in Decision 10.** All 35 years passed, and the all-years
+  step passed. After the upload every file was downloaded again and its
+  sha256 compared with the build; all 197 were equal, and the check
+  step reports every file as already replaced.
+- **The 38 returns.** Explained in Follow-up 1a.
+- **Found in the comparison before the upload.** The earlier files hold
+  16,298 returns for tax years 2010 and 2011 that the corrected files
+  do not, and 23,346,157 real values in columns that have no source in
+  the CORE. Both are stated in the release note and tracked in backlog
+  rows 9i, 9k and 9l. Counts and method:
+  `notes/core-corrections-2026-12-07/`.
+- **Release note.** `governance/release-notes/core-corrections-2026-12.md`.
+- **Notices.** Not yet sent.

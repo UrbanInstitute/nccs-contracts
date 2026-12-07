@@ -261,9 +261,26 @@ says how each count was made.
 
 ## Outcome
 
-Written when the work is done. It will state: the date the pre-2012
-files and the merged panel were republished, the per-year rows dropped,
-the per-year value changes in the merged panel, where the before copies
-are, the link to the release note, and the dates the Sector in Brief
-tables were rerun and the dashboard repointed. Until then this decision
-stays Proposed or Executing.
+State on 2026-12-07. This decision stays Executing until the Sector in
+Brief tables are rerun and the dashboard is repointed.
+
+- **Pre-2012 CORE.** Republished on 2026-11-24, and again on 2026-12-07
+  with blank values filled from older copies (the amendment above).
+  200 files under `processed_legacy/core/`: 8,080,630 rows for charities
+  and other nonprofits and 1,408,755 for private foundations, one row
+  per return.
+- **Merged panel, 1987 to 2011.** Republished on 2026-12-07. 200 files
+  under `processed_merged/core/`. Charities and other nonprofits go from
+  7,946,139 rows to 8,080,630; private foundations stay at 1,408,755.
+  The files for 2012 onward did not change.
+- **Rows dropped and values changed, per year.** In
+  `notes/core-corrections-2026-12-07/` (`legacy_rule1_*.csv`,
+  `merged_rule1_*.csv`) and `notes/adr-0057-fill-2026-12-03/`.
+- **Earlier files.** `processed_legacy/core/_superseded-2026-11/` (files
+  before 2026-11-24), `processed_legacy/core/_superseded-2026-12/` (files
+  of 2026-11-24) and `processed_merged/core/_superseded-2026-11/`. Each
+  copy was checked against the file it was copied from.
+- **Check after each upload.** Every file was downloaded again from S3
+  and its sha256 compared with the build. All were equal.
+- **Release note.** `governance/release-notes/core-corrections-2026-12.md`.
+- **Sector in Brief.** Not yet rerun (backlog row 9d).
