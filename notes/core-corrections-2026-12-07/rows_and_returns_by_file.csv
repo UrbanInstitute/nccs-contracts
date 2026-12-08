@@ -1,0 +1,195 @@
+product,year,form_or_file_group,old_rows,new_rows,old_keys,new_keys,old_na_key,new_na_key,only_old,only_new,cols_only_old,cols_only_new,common,rows_with_change
+pre-2012 CORE,1987,990combined,31454,31454,31454,31454,0,0,0,0,,,31454,0
+pre-2012 CORE,1987,990pf,1452,1452,1452,1452,0,0,0,0,,,1452,0
+pre-2012 CORE,1988,990combined,51571,51571,51571,51571,0,0,0,0,,,51571,2144
+pre-2012 CORE,1988,990pf,4249,4249,4249,4249,0,0,0,0,,,4249,0
+pre-2012 CORE,1989,990combined,223024,223024,223024,223024,0,0,0,0,,,223024,6223
+pre-2012 CORE,1989,990pf,32273,32273,32273,32273,0,0,0,0,,,32273,0
+pre-2012 CORE,1990,990combined,291121,291121,291121,291121,0,0,0,0,,,291121,8465
+pre-2012 CORE,1990,990pf,37932,37932,37932,37932,0,0,0,0,,,37932,1061
+pre-2012 CORE,1991,990combined,299736,299736,299736,299736,0,0,0,0,,,299736,21182
+pre-2012 CORE,1991,990pf,39555,39555,39555,39555,0,0,0,0,,,39555,912
+pre-2012 CORE,1992,990combined,297710,297710,297710,297710,0,0,0,0,,,297710,14109
+pre-2012 CORE,1992,990pf,40230,40230,40230,40230,0,0,0,0,,,40230,8
+pre-2012 CORE,1993,990combined,302589,302589,302589,302589,0,0,0,0,,,302589,7132
+pre-2012 CORE,1993,990pf,10897,10897,10897,10897,0,0,0,0,,,10897,157
+pre-2012 CORE,1994,990combined,307253,307253,307253,307253,1,1,0,0,,,307253,167
+pre-2012 CORE,1994,990pf,38602,38602,38602,38602,0,0,0,0,,,38602,434
+pre-2012 CORE,1995,990combined,318995,318995,318995,318995,2,2,0,0,,,318995,225
+pre-2012 CORE,1995,990pf,45220,45220,45220,45220,0,0,0,0,,,45220,1064
+pre-2012 CORE,1996,990combined,320325,320325,320325,320325,3,3,0,0,,,320325,312
+pre-2012 CORE,1996,990pf,48165,48165,48165,48165,0,0,0,0,,,48165,3561
+pre-2012 CORE,1997,990combined,286512,286512,286512,286512,0,0,0,0,,,286512,141
+pre-2012 CORE,1997,990pf,52381,52381,52381,52381,0,0,0,0,,,52381,1471
+pre-2012 CORE,1998,990combined,310492,310492,310492,310492,0,0,0,0,,,310492,52
+pre-2012 CORE,1998,990pf,58651,58651,58651,58651,0,0,0,0,,,58651,0
+pre-2012 CORE,1999,990combined,328887,328887,328887,328887,1,1,0,0,,,328887,25
+pre-2012 CORE,1999,990pf,57006,57006,57006,57006,0,0,0,0,,,57006,2
+pre-2012 CORE,2000,990combined,330400,330400,330400,330400,0,0,0,0,,,330400,11
+pre-2012 CORE,2000,990pf,63244,63244,63244,63244,0,0,0,0,,,63244,1420
+pre-2012 CORE,2001,990combined,344166,344166,344166,344166,0,0,0,0,,,344166,22
+pre-2012 CORE,2001,990pf,64495,64495,64495,64495,0,0,0,0,,,64495,3819
+pre-2012 CORE,2002,990combined,349522,349522,349522,349522,0,0,0,0,,,349522,22
+pre-2012 CORE,2002,990pf,69205,69205,69205,69205,0,0,0,0,,,69205,1859
+pre-2012 CORE,2003,990combined,370550,370550,370550,370550,0,0,0,0,,,370550,1403
+pre-2012 CORE,2003,990pf,73279,73279,73279,73279,0,0,0,0,,,73279,0
+pre-2012 CORE,2004,990combined,382647,382647,382647,382647,0,0,0,0,,,382647,3834
+pre-2012 CORE,2004,990pf,75460,75460,75460,75460,0,0,0,0,,,75460,4
+pre-2012 CORE,2005,990combined,392895,392895,392895,392895,0,0,0,0,,,392895,5846
+pre-2012 CORE,2005,990pf,79869,79869,79869,79869,0,0,0,0,,,79869,61
+pre-2012 CORE,2006,990combined,404123,404123,404123,404123,0,0,0,0,,,404123,12234
+pre-2012 CORE,2006,990pf,78776,78776,78776,78776,0,0,0,0,,,78776,19
+pre-2012 CORE,2007,990combined,421002,421002,421002,421002,0,0,0,0,,,421002,3707
+pre-2012 CORE,2007,990pf,81439,81439,81439,81439,0,0,0,0,,,81439,10
+pre-2012 CORE,2008,990combined,422927,422927,422927,422927,0,0,0,0,,,422927,13354
+pre-2012 CORE,2008,990pf,85009,85009,85009,85009,0,0,0,0,,,85009,9
+pre-2012 CORE,2009,990combined,428116,428116,428116,428116,0,0,0,0,,,428116,50294
+pre-2012 CORE,2009,990pf,90770,90770,90770,90770,0,0,0,0,,,90770,26
+pre-2012 CORE,2010,990combined,428833,428833,428833,428833,0,0,0,0,,,428833,58863
+pre-2012 CORE,2010,990pf,92160,92160,92160,92160,0,0,0,0,,,92160,0
+pre-2012 CORE,2011,990combined,435780,435780,435780,435780,0,0,0,0,,,435780,16804
+pre-2012 CORE,2011,990pf,88436,88436,88436,88436,0,0,0,0,,,88436,0
+merged panel 1987 to 2011,1987,990combined,31454,31454,31454,31454,0,0,0,0,,ein_prefixed EIN2 source_file_year,31454,0
+merged panel 1987 to 2011,1987,990pf,1452,1452,1452,1452,0,0,0,0,,ein_prefixed EIN2 source_file_year,1452,0
+merged panel 1987 to 2011,1988,990combined,51572,51571,51572,51571,0,0,1,0,,ein_prefixed EIN2 source_file_year,51571,1826
+merged panel 1987 to 2011,1988,990pf,4249,4249,4249,4249,0,0,0,0,,ein_prefixed EIN2 source_file_year,4249,16
+merged panel 1987 to 2011,1989,990combined,223025,223024,223025,223024,0,0,1,0,,ein_prefixed EIN2 source_file_year,223024,22775
+merged panel 1987 to 2011,1989,990pf,32273,32273,32273,32273,0,0,0,0,,ein_prefixed EIN2 source_file_year,32273,1115
+merged panel 1987 to 2011,1990,990combined,291123,291121,291123,291121,0,0,2,0,,ein_prefixed EIN2 source_file_year,291121,39195
+merged panel 1987 to 2011,1990,990pf,37932,37932,37932,37932,0,0,0,0,,ein_prefixed EIN2 source_file_year,37932,2440
+merged panel 1987 to 2011,1991,990combined,299750,299736,299750,299736,0,0,14,0,,ein_prefixed EIN2 source_file_year,299736,39419
+merged panel 1987 to 2011,1991,990pf,39555,39555,39555,39555,0,0,0,0,,ein_prefixed EIN2 source_file_year,39555,3282
+merged panel 1987 to 2011,1992,990combined,297728,297710,297728,297710,0,0,18,0,,ein_prefixed EIN2 source_file_year,297710,27491
+merged panel 1987 to 2011,1992,990pf,40230,40230,40230,40230,0,0,0,0,,ein_prefixed EIN2 source_file_year,40230,2392
+merged panel 1987 to 2011,1993,990combined,302861,302589,302861,302589,0,0,272,0,,ein_prefixed EIN2 source_file_year,302589,28717
+merged panel 1987 to 2011,1993,990pf,10897,10897,10897,10897,0,0,0,0,,ein_prefixed EIN2 source_file_year,10897,101
+merged panel 1987 to 2011,1994,990combined,307765,307253,307765,307253,1,1,512,0,,ein_prefixed EIN2 source_file_year,307253,13217
+merged panel 1987 to 2011,1994,990pf,38602,38602,38602,38602,0,0,0,0,,ein_prefixed EIN2 source_file_year,38602,145
+merged panel 1987 to 2011,1995,990combined,320012,318995,320012,318995,2,2,1017,0,,ein_prefixed EIN2 source_file_year,318995,12360
+merged panel 1987 to 2011,1995,990pf,45220,45220,45220,45220,0,0,0,0,,ein_prefixed EIN2 source_file_year,45220,1077
+merged panel 1987 to 2011,1996,990combined,321381,320325,321381,320325,3,3,1164,108,,ein_prefixed EIN2 source_file_year,320217,33390
+merged panel 1987 to 2011,1996,990pf,48165,48165,48165,48165,0,0,0,0,,ein_prefixed EIN2 source_file_year,48165,3601
+merged panel 1987 to 2011,1997,990combined,290430,286512,290430,286512,0,0,4341,423,,ein_prefixed EIN2 source_file_year,286089,46709
+merged panel 1987 to 2011,1997,990pf,52381,52381,52381,52381,0,0,0,0,,ein_prefixed EIN2 source_file_year,52381,1471
+merged panel 1987 to 2011,1998,990combined,315366,310492,315366,310492,0,0,15497,10623,,ein_prefixed EIN2 source_file_year,299869,29514
+merged panel 1987 to 2011,1998,990pf,58651,58651,58651,58651,0,0,0,0,,ein_prefixed EIN2 source_file_year,58651,2846
+merged panel 1987 to 2011,1999,990combined,196033,328887,196033,328887,11072,1,12387,145241,,ein_prefixed EIN2 source_file_year,183646,9029
+merged panel 1987 to 2011,1999,990pf,57006,57006,57006,57006,0,0,0,0,,ein_prefixed EIN2 source_file_year,57006,570
+merged panel 1987 to 2011,2000,990combined,317068,330400,317068,330400,0,0,127,13459,,ein_prefixed EIN2 source_file_year,316941,1517
+merged panel 1987 to 2011,2000,990pf,63244,63244,63244,63244,0,0,0,0,,ein_prefixed EIN2 source_file_year,63244,0
+merged panel 1987 to 2011,2001,990combined,344176,344166,344176,344166,0,0,10,0,,ein_prefixed EIN2 source_file_year,344166,2016
+merged panel 1987 to 2011,2001,990pf,64495,64495,64495,64495,0,0,0,0,,ein_prefixed EIN2 source_file_year,64495,12
+merged panel 1987 to 2011,2002,990combined,349522,349522,349522,349522,0,0,0,0,,ein_prefixed EIN2 source_file_year,349522,1198
+merged panel 1987 to 2011,2002,990pf,69205,69205,69205,69205,0,0,0,0,,ein_prefixed EIN2 source_file_year,69205,26
+merged panel 1987 to 2011,2003,990combined,370550,370550,370550,370550,0,0,0,0,,ein_prefixed EIN2 source_file_year,370550,2469
+merged panel 1987 to 2011,2003,990pf,73279,73279,73279,73279,0,0,0,0,,ein_prefixed EIN2 source_file_year,73279,39
+merged panel 1987 to 2011,2004,990combined,382647,382647,382647,382647,0,0,0,0,,ein_prefixed EIN2 source_file_year,382647,18013
+merged panel 1987 to 2011,2004,990pf,75460,75460,75460,75460,0,0,0,0,,ein_prefixed EIN2 source_file_year,75460,53
+merged panel 1987 to 2011,2005,990combined,392895,392895,392895,392895,0,0,0,0,,ein_prefixed EIN2 source_file_year,392895,31459
+merged panel 1987 to 2011,2005,990pf,79869,79869,79869,79869,0,0,0,0,,ein_prefixed EIN2 source_file_year,79869,420
+merged panel 1987 to 2011,2006,990combined,404123,404123,404123,404123,0,0,0,0,,ein_prefixed EIN2 source_file_year,404123,34728
+merged panel 1987 to 2011,2006,990pf,78776,78776,78776,78776,0,0,0,0,,ein_prefixed EIN2 source_file_year,78776,510
+merged panel 1987 to 2011,2007,990combined,421002,421002,421002,421002,0,0,0,0,,ein_prefixed EIN2 source_file_year,421002,56301
+merged panel 1987 to 2011,2007,990pf,81439,81439,81439,81439,0,0,0,0,,ein_prefixed EIN2 source_file_year,81439,948
+merged panel 1987 to 2011,2008,990combined,422927,422927,422927,422927,0,0,0,0,,ein_prefixed EIN2 source_file_year,422927,62363
+merged panel 1987 to 2011,2008,990pf,85009,85009,85009,85009,0,0,0,0,,ein_prefixed EIN2 source_file_year,85009,1009
+merged panel 1987 to 2011,2009,990combined,428116,428116,428116,428116,0,0,0,0,,ein_prefixed EIN2 source_file_year,428116,66973
+merged panel 1987 to 2011,2009,990pf,90770,90770,90770,90770,0,0,0,0,,ein_prefixed EIN2 source_file_year,90770,2122
+merged panel 1987 to 2011,2010,990combined,428833,428833,428833,428833,0,0,0,0,,ein_prefixed EIN2 source_file_year,428833,60162
+merged panel 1987 to 2011,2010,990pf,92160,92160,92160,92160,0,0,0,0,,ein_prefixed EIN2 source_file_year,92160,513
+merged panel 1987 to 2011,2011,990combined,435780,435780,435780,435780,0,0,0,0,,ein_prefixed EIN2 source_file_year,435780,16804
+merged panel 1987 to 2011,2011,990pf,88436,88436,88436,88436,0,0,0,0,,ein_prefixed EIN2 source_file_year,88436,10
+harmonized,2012,501c3-pc,197511,212173,193469,212172,,,94319,113022,,ein tax_period source_form is_amendment extract_year,99150,99150
+harmonized,2013,501c3-pc,206459,216517,206447,216517,,,102187,112257,,ein tax_period source_form is_amendment extract_year,104260,104260
+harmonized,2014,501c3-pc,204557,220593,204539,220593,,,95657,111711,,ein tax_period source_form is_amendment extract_year,108882,108882
+harmonized,2015,501c3-pc,208310,224336,208276,224336,,,93830,109890,,ein tax_period source_form is_amendment extract_year,114446,114446
+harmonized,2016,501c3-pc,211316,227716,211228,227716,,,95244,111732,,ein tax_period source_form is_amendment extract_year,115984,115984
+harmonized,2017,501c3-pc,223410,231671,223129,231671,,,96874,105416,,ein tax_period source_form is_amendment extract_year,126255,126255
+harmonized,2018,501c3-pc,236886,235909,236234,235909,,,89704,89379,,ein tax_period source_form is_amendment extract_year,146530,146530
+harmonized,2019,501c3-pc,242995,240256,240646,240255,,,20906,20515,,ein tax_period source_form is_amendment extract_year,219740,219740
+harmonized,2020,501c3-pc,250037,239200,238667,239200,,,278,811,,ein tax_period source_form is_amendment extract_year,238389,238389
+harmonized,2021,501c3-pc,454474,247330,245660,247328,,,144,1812,,ein tax_period source_form is_amendment extract_year,245516,245516
+harmonized,2022,501c3-pc,276445,257128,249008,257128,,,22,8142,,ein tax_period source_form is_amendment extract_year,248986,248986
+harmonized,2023,501c3-pc,27937,256810,27937,256810,,,0,228873,,ein tax_period source_form is_amendment extract_year,27937,27937
+harmonized,1989,501c3-pz,138982,93176,122154,93176,,,66488,37510,,ein tax_period source_form is_amendment extract_year,55666,55666
+harmonized,1990,501c3-pz,143414,126292,130310,126292,,,70497,66479,,ein tax_period source_form is_amendment extract_year,59813,59813
+harmonized,1991,501c3-pz,140516,134346,140029,134346,,,76171,70488,,ein tax_period source_form is_amendment extract_year,63858,63858
+harmonized,1992,501c3-pz,147538,143210,147006,143210,,,79963,76167,,ein tax_period source_form is_amendment extract_year,67043,67043
+harmonized,1993,501c3-pz,155171,148879,153282,148879,,,84352,79949,,ein tax_period source_form is_amendment extract_year,68930,68930
+harmonized,1994,501c3-pz,164726,156140,159212,156140,,,87417,84345,,ein tax_period source_form is_amendment extract_year,71795,71795
+harmonized,1995,501c3-pz,181311,164399,168536,164399,,,91534,87397,,ein tax_period source_form is_amendment extract_year,77002,77002
+harmonized,1996,501c3-pz,248102,174878,190356,174878,,,106772,91294,,ein tax_period source_form is_amendment extract_year,83584,83584
+harmonized,1997,501c3-pz,226833,187819,193706,187819,,,107375,101488,,ein tax_period source_form is_amendment extract_year,86331,86331
+harmonized,1998,501c3-pz,229379,193734,211775,193734,,,56792,38751,,ein tax_period source_form is_amendment extract_year,154983,154983
+harmonized,1999,501c3-pz,230149,203951,229821,203951,,,191819,165949,,ein tax_period source_form is_amendment extract_year,38002,38002
+harmonized,2000,501c3-pz,215878,211715,213064,211715,,,112413,111064,,ein tax_period source_form is_amendment extract_year,100651,100651
+harmonized,2001,501c3-pz,215049,215420,211359,215420,,,108350,112411,,ein tax_period source_form is_amendment extract_year,103009,103009
+harmonized,2002,501c3-pz,240754,223245,237443,223245,,,122548,108350,,ein tax_period source_form is_amendment extract_year,114895,114895
+harmonized,2003,501c3-pz,253808,242557,245946,242557,,,125936,122547,,ein tax_period source_form is_amendment extract_year,120010,120010
+harmonized,2004,501c3-pz,269174,253335,257976,253335,,,130577,125936,,ein tax_period source_form is_amendment extract_year,127399,127399
+harmonized,2005,501c3-pz,273288,264475,270145,264475,,,136246,130576,,ein tax_period source_form is_amendment extract_year,133899,133899
+harmonized,2006,501c3-pz,297813,274247,273541,274247,,,135535,136241,,ein tax_period source_form is_amendment extract_year,138006,138006
+harmonized,2007,501c3-pz,363548,287471,295438,287471,,,143496,135529,,ein tax_period source_form is_amendment extract_year,151942,151942
+harmonized,2008,501c3-pz,325423,288867,279949,288867,,,134575,143493,,ein tax_period source_form is_amendment extract_year,145374,145374
+harmonized,2009,501c3-pz,365101,292464,300423,292464,,,142497,134538,,ein tax_period source_form is_amendment extract_year,157926,157926
+harmonized,2010,501c3-pz,331940,296548,295767,296548,,,141643,142424,,ein tax_period source_form is_amendment extract_year,154124,154124
+harmonized,2011,501c3-pz,375445,313068,327343,313068,,,153016,138741,,ein tax_period source_form is_amendment extract_year,174327,174327
+harmonized,2012,501c3-pz,380154,373396,330486,373394,,,144092,187000,,ein tax_period source_form is_amendment extract_year,186394,186394
+harmonized,2013,501c3-pz,392766,379342,352221,379342,,,155889,183010,,ein tax_period source_form is_amendment extract_year,196332,196332
+harmonized,2014,501c3-pz,349979,382849,349877,382849,,,143857,176829,,ein tax_period source_form is_amendment extract_year,206020,206020
+harmonized,2015,501c3-pz,356891,389453,356716,389452,,,139008,171744,,ein tax_period source_form is_amendment extract_year,217708,217708
+harmonized,2016,501c3-pz,366539,392883,360828,392882,,,140501,172555,,ein tax_period source_form is_amendment extract_year,220327,220327
+harmonized,2017,501c3-pz,393701,395528,380393,395527,,,142772,157906,,ein tax_period source_form is_amendment extract_year,237621,237621
+harmonized,2018,501c3-pz,401292,400663,399169,400663,,,130491,131985,,ein tax_period source_form is_amendment extract_year,268678,268678
+harmonized,2019,501c3-pz,410392,403417,403420,403416,,,37472,37468,,ein tax_period source_form is_amendment extract_year,365948,365948
+harmonized,2020,501c3-pz,441026,401311,399452,401310,,,502,2360,,ein tax_period source_form is_amendment extract_year,398950,398950
+harmonized,2021,501c3-pz,721180,399405,394838,399403,,,265,4830,,ein tax_period source_form is_amendment extract_year,394573,394573
+harmonized,2022,501c3-pz,443601,408774,392795,408774,,,38,16017,,ein tax_period source_form is_amendment extract_year,392757,392757
+harmonized,2023,501c3-pz,52261,403972,52261,403972,,,0,351711,,ein tax_period source_form is_amendment extract_year,52261,52261
+harmonized,2012,501ce-pc,69866,75711,69706,75707,,,28253,34254,,ein tax_period source_form is_amendment extract_year,41453,41453
+harmonized,2013,501ce-pc,71336,75625,71332,75622,,,28954,33244,,ein tax_period source_form is_amendment extract_year,42378,42378
+harmonized,2014,501ce-pc,70572,76000,70564,75997,,,26126,31559,,ein tax_period source_form is_amendment extract_year,44438,44438
+harmonized,2015,501ce-pc,70684,76127,70674,76126,,,25087,30539,,ein tax_period source_form is_amendment extract_year,45587,45587
+harmonized,2016,501ce-pc,70573,76068,70550,76068,,,25092,30610,,ein tax_period source_form is_amendment extract_year,45458,45458
+harmonized,2017,501ce-pc,73046,76079,72984,76079,,,25019,28114,,ein tax_period source_form is_amendment extract_year,47965,47965
+harmonized,2018,501ce-pc,75313,75752,75163,75752,,,22082,22671,,ein tax_period source_form is_amendment extract_year,53081,53081
+harmonized,2019,501ce-pc,76492,75377,75887,75373,,,8706,8192,,ein tax_period source_form is_amendment extract_year,67181,67181
+harmonized,2020,501ce-pc,76305,73296,73037,73296,,,192,451,,ein tax_period source_form is_amendment extract_year,72845,72845
+harmonized,2021,501ce-pc,132515,73766,73300,73766,,,13,479,,ein tax_period source_form is_amendment extract_year,73287,73287
+harmonized,2022,501ce-pc,84202,74887,72876,74886,,,0,2010,,ein tax_period source_form is_amendment extract_year,72876,72876
+harmonized,2023,501ce-pc,11617,72773,11617,72773,,,0,61156,,ein tax_period source_form is_amendment extract_year,11617,11617
+harmonized,1989,501ce-pz,197286,129848,162904,129848,,,67091,34035,,ein tax_period source_form is_amendment extract_year,95813,95813
+harmonized,1990,501ce-pz,191180,164829,166776,164829,,,68863,66916,,ein tax_period source_form is_amendment extract_year,97913,97913
+harmonized,1991,501ce-pz,195418,165390,164292,165390,,,67552,68650,,ein tax_period source_form is_amendment extract_year,96740,96740
+harmonized,1992,501ce-pz,191546,154500,154605,154500,,,67452,67347,,ein tax_period source_form is_amendment extract_year,87153,87153
+harmonized,1993,501ce-pz,173451,153710,150642,153710,,,64227,67295,,ein tax_period source_form is_amendment extract_year,86415,86415
+harmonized,1994,501ce-pz,161919,151113,159783,151113,,,72734,64064,,ein tax_period source_form is_amendment extract_year,87049,87049
+harmonized,1995,501ce-pz,153078,154596,146271,154596,,,64253,72578,,ein tax_period source_form is_amendment extract_year,82018,82018
+harmonized,1996,501ce-pz,143080,145447,133321,145447,,,51899,64025,,ein tax_period source_form is_amendment extract_year,81422,81422
+harmonized,1997,501ce-pz,91857,98693,91857,98693,,,44852,51688,,ein tax_period source_form is_amendment extract_year,47005,47005
+harmonized,1998,501ce-pz,130003,116758,130003,116758,,,58097,44852,,ein tax_period source_form is_amendment extract_year,71906,71906
+harmonized,1999,501ce-pz,114809,124936,114809,124936,,,47966,58093,,ein tax_period source_form is_amendment extract_year,66843,66843
+harmonized,2000,501ce-pz,131959,118685,122739,118685,,,52020,47966,,ein tax_period source_form is_amendment extract_year,70719,70719
+harmonized,2001,501ce-pz,144170,128746,129015,128746,,,52289,52020,,ein tax_period source_form is_amendment extract_year,76726,76726
+harmonized,2002,501ce-pz,127249,126277,127188,126277,,,53200,52289,,ein tax_period source_form is_amendment extract_year,73988,73988
+harmonized,2003,501ce-pz,130221,127993,129576,127993,,,54782,53199,,ein tax_period source_form is_amendment extract_year,74794,74794
+harmonized,2004,501ce-pz,141105,129312,128403,129312,,,53872,54781,,ein tax_period source_form is_amendment extract_year,74531,74531
+harmonized,2005,501ce-pz,150913,128420,128949,128420,,,54400,53871,,ein tax_period source_form is_amendment extract_year,74549,74549
+harmonized,2006,501ce-pz,131680,129876,128369,129876,,,52889,54396,,ein tax_period source_form is_amendment extract_year,75480,75480
+harmonized,2007,501ce-pz,152454,133531,136409,133531,,,55763,52885,,ein tax_period source_form is_amendment extract_year,80646,80646
+harmonized,2008,501ce-pz,154024,134060,131863,134060,,,53561,55758,,ein tax_period source_form is_amendment extract_year,78302,78302
+harmonized,2009,501ce-pz,174127,135652,137965,135652,,,55848,53535,,ein tax_period source_form is_amendment extract_year,82117,82117
+harmonized,2010,501ce-pz,151223,132285,127651,132285,,,51154,55788,,ein tax_period source_form is_amendment extract_year,76497,76497
+harmonized,2011,501ce-pz,142040,122712,126913,122712,,,53995,49794,,ein tax_period source_form is_amendment extract_year,72918,72918
+harmonized,2012,501ce-pz,134445,136725,124316,136720,,,51118,63522,,ein tax_period source_form is_amendment extract_year,73198,73198
+harmonized,2013,501ce-pz,143341,136184,125975,136180,,,51179,61384,,ein tax_period source_form is_amendment extract_year,74796,74796
+harmonized,2014,501ce-pz,122775,133924,122708,133921,,,45244,56457,,ein tax_period source_form is_amendment extract_year,77464,77464
+harmonized,2015,501ce-pz,122007,133265,121914,133264,,,42664,54014,,ein tax_period source_form is_amendment extract_year,79250,79250
+harmonized,2016,501ce-pz,121923,131505,120701,131504,,,42634,53437,,ein tax_period source_form is_amendment extract_year,78067,78067
+harmonized,2017,501ce-pz,130342,130774,124888,130772,,,42408,48292,,ein tax_period source_form is_amendment extract_year,82480,82480
+harmonized,2018,501ce-pz,127001,127781,126603,127781,,,37914,39092,,ein tax_period source_form is_amendment extract_year,88689,88689
+harmonized,2019,501ce-pz,127438,125164,126016,125160,,,15266,14410,,ein tax_period source_form is_amendment extract_year,110750,110750
+harmonized,2020,501ce-pz,133767,121785,121579,121785,,,727,933,,ein tax_period source_form is_amendment extract_year,120852,120852
+harmonized,2021,501ce-pz,208567,117468,116439,117468,,,146,1175,,ein tax_period source_form is_amendment extract_year,116293,116293
+harmonized,2022,501ce-pz,132558,116301,112815,116300,,,1,3486,,ein tax_period source_form is_amendment extract_year,112814,112814
+harmonized,2023,501ce-pz,20209,111797,20209,111797,,,0,91588,,ein tax_period source_form is_amendment extract_year,20209,20209
