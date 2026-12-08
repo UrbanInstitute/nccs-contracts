@@ -5,7 +5,7 @@
 
 - Pre-2012 CORE, tax years 1987 to 2011: `s3://nccsdata/processed_legacy/core/` (200 files).
 - Merged panel, tax years 1987 to 2011: `s3://nccsdata/processed_merged/core/` (200 files). The files for 2012 onward did not change.
-- Harmonized CORE files in the older `F9_` column layout, 1989 to 2023: `s3://nccsdata/harmonized/core/` (197 files replaced or added).
+- Harmonized CORE files in the older `F9_` column layout, 1989 to 2023: `s3://nccsdata/harmonized/core/` (197 files replaced or added: 94 yearly CSV files replaced, 94 parquet copies added, 4 all-years parquet files and 4 dictionaries replaced, and one table of old and new column names added). The file `harmonized/core/_manifest.json` lists each file's size and sha256.
 
 **Released by:** Thiyaghessan Poongundranar, based on commit `cf84adb` of `nccs-data-core`.
 **Pipeline author:** Thiyaghessan Poongundranar.
