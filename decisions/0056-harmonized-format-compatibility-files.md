@@ -392,8 +392,18 @@ nothing is lost.
 
 ## Outcome
 
-State on 2026-12-07. This decision stays Executing until the notices in
-Follow-up 5 are sent.
+State on 2026-12-07. This decision stays Executing until both of these
+are done: the notices in Follow-up 5 are sent, and the 425 returns
+below are traced.
+
+- **One check in Decision 10 was not met.** Decision 10 says an
+  unexplained set of returns that are only in the old files stops the
+  upload. The comparison before the upload left 425 such returns
+  untraced. The maintainer saw the comparison and decided on 2026-12-07
+  to publish anyway, because the old files stay available unchanged and
+  the damaged dollar amounts were the larger harm to users. The check
+  stays open: backlog row 9k traces the 425 returns, and this section
+  will record the result.
 
 - **Published.** 2026-12-07, from commit `cf84adb` of `nccs-data-core`:
   197 files replaced or added under `harmonized/core/`.

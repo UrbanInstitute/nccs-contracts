@@ -61,6 +61,16 @@ Harmonized files:
    - the published value is a damaged number (not zero and smaller in size than 1e-300);
    - the published value is real, and the replacement is blank in that column for every return of the same source form in that file;
    - the published value is real, and the replacement does fill that column for other returns of the same source form in that file.
+   The fourth cause is what the comparison observed. It does not show why the column is blank. The 23,346,157 values with that cause were then checked against the published table of old and new column names (`harmonized/core/dd/HARMONIZED-COLUMN-MAP.csv`), by column and source form:
+
+   | What the table says for the column and form | Values |
+   |---|---|
+   | Status `empty`: no CORE column holds this | 12,671,091 |
+   | The column is not listed in the table | 4,968,922 |
+   | The column is listed, with no row for this form | 3,030,796 |
+   | A CORE column is named for this form | 2,675,348 |
+
+   The first three rows add to 20,670,809. The last row is not explained by the table: 2,532,990 of it is `F9_05_UBIZ_IMCOME_OVER_LIMIT_X` in the pre-2012 files.
 6. A return only in the published files has one cause, tested in this order:
    - the published row has a blank period end;
    - the return is in the replacement under another file group;
