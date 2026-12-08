@@ -15,7 +15,7 @@
 
 Pre-2012 CORE and merged panel:
 
-- Each return (one EIN and one period end) now has one row. The earlier files repeated returns, because each yearly NCCS file carried some returns forward from the year before.
+- Each return (one EIN and one period end) now has one row in the pre-2012 CORE. The files published before 2026-11-24 repeated returns, because each yearly NCCS file carried some returns forward from the year before. The merged panel already held one row per return.
 - Where the newest copy of a return has a blank value and an older copy has the value, the file now holds the value.
 - The 1999 NCCS charity file held wrong period ends. They are rebuilt, so 169,854 returns that were missing are now present, and tax year 1999 grows from 196,033 to 328,887 rows in the merged panel.
 - Three columns are added: `ein_prefixed`, `EIN2` and `source_file_year` (the year of the NCCS file a row came from).
