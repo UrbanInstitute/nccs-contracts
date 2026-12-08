@@ -159,11 +159,40 @@ for users to look.
   | `old_name` | The column name in the old format |
   | `source_form` | The rows the mapping applies to: `990`, `990ez`, `legacy_pz` (pre-2012 charity and nonprofit files), `legacy_pf` (pre-2012 private foundation files) or `all` |
   | `current_name` | The column in the current CORE or the pre-2012 CORE. Blank when there is none |
-  | `years` | The tax years the mapping covers |
-  | `transform` | Blank means the value is copied unchanged |
+  | `years` | The tax years the mapping covers. Always tax years (the year the return's period ends), for both old formats |
+  | `source_file_years` | For `nccs_pre_2012` rows: the years in the names of the NCCS files that hold the old column. Blank for `harmonized_f9` rows |
+  | `transform` | How the value in the current column differs from the value in the old column. One named change from the list below, or `none` |
   | `status` | `mapped`; `empty` (the old column is in the harmonized files with no values); `not_carried` (an original NCCS column that the CORE does not hold) |
   | `note` | A plain sentence for every row that is not `mapped`, giving the reason |
 
+- **Two kinds of year, kept apart.** An NCCS file named for one year
+  holds returns for several tax years: the 1989 file holds returns whose
+  period ends in 1987. The two name files in `nccs-data-core` record
+  the years in the file names (their `years_present` column). That goes
+  into `source_file_years`. The build works out `years` separately,
+  from the published pre-2012 CORE: the tax years of the rows whose
+  `source_file_year` is one of those files. For `harmonized_f9` rows,
+  `years` is already tax years: the build of the harmonized files tests
+  it against each return's tax year.
+- **The value changes are written down, never assumed.** The pre-2012
+  step changes some values as it renames them. The published `F9_`
+  table leaves `transform` blank because those files copy the CORE
+  value unchanged. That is not true for the original NCCS names. For
+  them the build fills `transform` from the code that makes the change
+  (`apply_transforms()` in `R/03_legacy_harmonize.R`), with one of:
+
+  | `transform` | What the pre-2012 step does | Example |
+  |---|---|---|
+  | `ein_dashed` | Writes the EIN with a dash | `123456789` becomes `12-3456789` |
+  | `tax_period` | Trims spaces from the period end. In the 1999 charity file the period end is rebuilt (ADR 0057) | |
+  | `subsection_code` | Reads the 501(c) subsection code as a whole number. An unknown code becomes blank | `03` becomes `3` |
+  | `indicator_to_logical` | Turns a yes or no letter into TRUE or FALSE | `Y` becomes `TRUE` |
+  | `efile_indicator` | Turns the e-file letter into TRUE or FALSE | `E` becomes `TRUE` |
+  | `amount_to_number` | Reads a dollar amount as a number: removes currency formatting, and reads parentheses as a minus sign. A value it cannot read becomes blank | `(1,200)` becomes `-1200` |
+  | `none` | Copies the value unchanged | |
+
+  A blank `transform` is not allowed in the new table. The rows copied
+  from the published `F9_` table get `none`.
 - **What it does not hold.** It does not hold data values, and it does
   not say which returns belong to an old file group. It does not hold
   the IRS source names or the NODC names; those belong to the table
@@ -186,7 +215,16 @@ for users to look.
    and years. The build stops and names the row if one is not.
 2. One old format, old name, form and span of years appears once.
 3. The rows with `old_format` = `harmonized_f9` equal the published
-   `HARMONIZED-COLUMN-MAP.csv`, row for row.
+   `HARMONIZED-COLUMN-MAP.csv`, row for row, apart from `transform`
+   (`none` where the published file is blank) and the added columns.
+4. Values, for every `nccs_pre_2012` row with status `mapped`: for at
+   least one NCCS file year, the old column's values, after the
+   recorded `transform`, equal the current column's values in the
+   pre-2012 CORE for the same returns. A check of column names alone
+   cannot catch a wrong `transform`. The build stops and names the row
+   on a mismatch.
+5. Every `years` value for a `nccs_pre_2012` row comes from the
+   pre-2012 CORE, not from a file name, and no `transform` is blank.
 
 **ADR 0046.** That decision is still Proposed. Its table would hold the
 same current names and `F9_` names, plus the IRS source names. When it
@@ -197,7 +235,7 @@ restate these mappings. Backlog row C2 says so.
 
 | Step | Repo | What |
 |---|---|---|
-| 1 | `nccs-data-core` | Build the table from the three files in `data/crosswalks/`, with the three checks. |
+| 1 | `nccs-data-core` | Build the table from the three files in `data/crosswalks/`, with the five checks. Check 4 reads the NCCS files and the pre-2012 CORE, so it runs on EC2. |
 | 2 | `nccs-contracts` | Written agreement `contracts/core-column-names.yml`; `ARCHITECTURE.md` entry. |
 | 3 | `nccs-data-core` | Publish, with the maintainer's go. |
 | 4 | `nccs` | Link the table from the CORE catalog page, in place of the link to the copy in the harmonized folder. |
