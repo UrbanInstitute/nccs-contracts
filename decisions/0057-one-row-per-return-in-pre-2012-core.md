@@ -261,9 +261,17 @@ says how each count was made.
 
 ## Outcome
 
-Written when the work is done. It will state: the date the pre-2012
-files and the merged panel were republished, the per-year rows dropped,
-the per-year value changes in the merged panel, where the before copies
-are, the link to the release note, and the dates the Sector in Brief
-tables were rerun and the dashboard repointed. Until then this decision
-stays Proposed or Executing.
+State on 2026-12-07. This decision stays Executing until the Sector in
+Brief tables are rerun and the dashboard is repointed.
+
+- **Published.** The pre-2012 CORE on 2026-11-24, and again on
+  2026-12-07 with blank values filled from older copies (the amendment
+  above). The merged panel for 1987 to 2011 on 2026-12-07.
+- **Full account.** The
+  [release note](../governance/release-notes/core-corrections-2026-12.md)
+  gives the row counts, where the earlier files are, and how each upload
+  was checked.
+- **Rows dropped and values changed, per year.**
+  [`notes/core-corrections-2026-12-07/`](../notes/core-corrections-2026-12-07/)
+  and [`notes/adr-0057-fill-2026-12-03/`](../notes/adr-0057-fill-2026-12-03/).
+- **Sector in Brief.** Not yet rerun (backlog row 9d).

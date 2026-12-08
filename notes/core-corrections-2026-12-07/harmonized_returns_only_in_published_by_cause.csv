@@ -1,0 +1,68 @@
+period_end_year,cause,returns
+2010,"late return, only in the 2012 or 2013 NCCS file",2644
+2011,"late return, only in the 2012 or 2013 NCCS file",13654
+1984,not traced,1
+1995,not traced,1
+1996,not traced,2
+1997,not traced,2
+2000,not traced,2
+2002,not traced,2
+2004,not traced,2
+2005,not traced,3
+2006,not traced,6
+2007,not traced,8
+2008,not traced,51
+2009,not traced,82
+2010,not traced,109
+2011,not traced,140
+2012,not traced,2
+2013,not traced,4
+2014,not traced,1
+2015,not traced,1
+2016,not traced,1
+2018,not traced,2
+2019,not traced,1
+2020,not traced,1
+2021,not traced,1
+,published row has a blank period end (damaged 1999 NCCS file),11070
+2031,published row has a blank period end (damaged 1999 NCCS file),1
+1989,"return is in the replacement, in another file group",178
+1990,"return is in the replacement, in another file group",221
+1991,"return is in the replacement, in another file group",212
+1992,"return is in the replacement, in another file group",163
+1993,"return is in the replacement, in another file group",177
+1994,"return is in the replacement, in another file group",179
+1995,"return is in the replacement, in another file group",229
+1996,"return is in the replacement, in another file group",268
+1997,"return is in the replacement, in another file group",109
+1998,"return is in the replacement, in another file group",201
+1999,"return is in the replacement, in another file group",15
+2008,"return is in the replacement, in another file group",10
+2009,"return is in the replacement, in another file group",9
+2010,"return is in the replacement, in another file group",63
+2011,"return is in the replacement, in another file group",43
+2012,"return is in the replacement, in another file group",3014
+2013,"return is in the replacement, in another file group",2786
+2014,"return is in the replacement, in another file group",476
+2015,"return is in the replacement, in another file group",61
+2016,"return is in the replacement, in another file group",92
+2017,"return is in the replacement, in another file group",230
+2018,"return is in the replacement, in another file group",1829
+2019,"return is in the replacement, in another file group",1926
+2020,"return is in the replacement, in another file group",1228
+2021,"return is in the replacement, in another file group",410
+2022,"return is in the replacement, in another file group",39
+1988,wrong period end from the damaged 1999 NCCS file,1
+1989,wrong period end from the damaged 1999 NCCS file,1
+1990,wrong period end from the damaged 1999 NCCS file,2
+1991,wrong period end from the damaged 1999 NCCS file,14
+1992,wrong period end from the damaged 1999 NCCS file,18
+1993,wrong period end from the damaged 1999 NCCS file,272
+1994,wrong period end from the damaged 1999 NCCS file,512
+1995,wrong period end from the damaged 1999 NCCS file,1017
+1996,wrong period end from the damaged 1999 NCCS file,1164
+1997,wrong period end from the damaged 1999 NCCS file,4341
+1998,wrong period end from the damaged 1999 NCCS file,15497
+1999,wrong period end from the damaged 1999 NCCS file,1316
+2000,wrong period end from the damaged 1999 NCCS file,127
+2001,wrong period end from the damaged 1999 NCCS file,10

@@ -392,8 +392,26 @@ nothing is lost.
 
 ## Outcome
 
-Written when the work is done. It will state: the date of the rewrite,
-the list of files replaced with their new sizes and hashes, where the
-copy-aside is, the results of every check in Decision 10 per year, the
-38 returns explained, and the dates of the notices. Until then this
-decision stays Proposed or Executing.
+State on 2026-12-07. This decision stays Executing until both of these
+are done: the notices in Follow-up 5 are sent, and the 425 returns
+below are traced.
+
+- **One check in Decision 10 was not met.** Decision 10 says an
+  unexplained set of returns that are only in the old files stops the
+  upload. The comparison before the upload left 425 such returns
+  untraced. The maintainer saw the comparison and decided on 2026-12-07
+  to publish anyway, because the old files stay available unchanged and
+  the damaged dollar amounts were the larger harm to users. The check
+  stays open: backlog row 9k traces the 425 returns, and this section
+  will record the result.
+
+- **Published.** 2026-12-07, from commit `cf84adb` of `nccs-data-core`:
+  197 files replaced or added under `harmonized/core/`.
+- **Full account.** The
+  [release note](../governance/release-notes/core-corrections-2026-12.md)
+  says what changed, what the corrected files do not hold, where the
+  earlier files are, and how the upload was checked.
+- **Counts and method.**
+  [`notes/core-corrections-2026-12-07/`](../notes/core-corrections-2026-12-07/).
+- **The 38 returns.** Explained in Follow-up 1a.
+- **Notices.** Not yet sent.
