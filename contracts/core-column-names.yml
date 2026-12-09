@@ -1,0 +1,106 @@
+# Written 2026-12-09 for ADR 0043, amendment of 2026-12-08.
+#
+# What this is: one list that gives, for each old CORE column name, the
+# column that holds it today. It covers both sets of old names: the
+# original NCCS names of 1989 to 2011 (for example TOTREV) and the F9_
+# names of the harmonized files (for example F9_10_ASSET_TOT_EOY).
+#
+# What it is not: it holds no return data, and it does not say that two
+# columns mean the same thing. A row says which column the published
+# CORE holds the old column's values in. Backlog row 9p tracks the review
+# of whether each pairing is also right in meaning.
+
+name: core-column-names
+
+description: >
+  One list of old and new CORE column names. Each row gives one old
+  column name, the form and tax years it applies to, the current CORE
+  column that holds its values (or blank when none does), and how the
+  value was changed on the way. Published as CSV and parquet with a
+  dictionary. Replaces the `legacy-column-map` of ADR 0043 Decision 2.
+
+producer:
+  repo: UrbanInstitute/nccs-data-core
+  publish_path: R/17_core_column_names_upload.R  # built by R/15_core_column_names.R, tested against the NCCS files by R/16_core_column_names_value_check.R; steps in docs/core-column-names-how-to.md
+
+format: csv  # the same rows are also published as parquet
+compression: none
+partitioned: false
+
+s3:
+  bucket: nccsdata
+  key_prefix: lookups/core-column-names/
+  versioned_template: "lookups/core-column-names/{version}/core_column_names.csv"  # version = vYYYY_MM, for example v2026_12
+  latest_template: lookups/core-column-names/latest/core_column_names.csv
+  # Each of the two folders holds four files:
+  #   core_column_names.csv             the list
+  #   core_column_names.parquet         the same rows
+  #   core_column_names_dictionary.csv  one row per column of the list
+  #   _manifest.json                    what the folder holds and what it was made from
+
+cadence:
+  type: on-change
+  notes: >
+    Published again only when a pairing changes: a correction to the
+    name files in nccs-data-core/data/crosswalks/, or a new upload of the
+    pre-2012 CORE. A changed list gets a new version folder. A published
+    version is never changed (ADR 0042). The `latest` folder is replaced
+    with a copy of the newest version.
+
+manifest:
+  path: lookups/core-column-names/latest/_manifest.json  # the same file is in each version folder
+  schema_version: 2  # ADR 0014 shape, plus a `checks` block: build_passed, value_check_passed, pairs_checked, returns_compared
+
+schema:
+  source: inline
+  # One row is one old name, for one form, for one span of years.
+  # (old_format, old_name, source_form, years) is unique.
+  columns:
+    - {name: old_format,        type: string, nullable: false, description: "Which set of old names the row belongs to: nccs_pre_2012 (NCCS CORE files, 1989 to 2011) or harmonized_f9 (the F9_ names of the harmonized files)."}
+    - {name: old_name,          type: string, nullable: false, description: "The column name in the old format."}
+    - {name: source_form,       type: string, nullable: false, description: "The rows the pairing applies to: 990, 990ez, legacy_pz (pre-2012 charity and nonprofit files), legacy_pf (pre-2012 private foundation files) or all."}
+    - {name: current_name,      type: string, nullable: true,  description: "The column in the current CORE or the pre-2012 CORE. Blank when there is none."}
+    - {name: years,             type: string, nullable: true,  description: "The tax years the pairing covers. A tax year is the year the return's period ends."}
+    - {name: source_file_years, type: string, nullable: true,  description: "For nccs_pre_2012 rows: the years in the names of the NCCS files that hold the old column. Blank for harmonized_f9 rows."}
+    - {name: transform,         type: string, nullable: false, description: "How the value in the current column differs from the value in the old column: ein_dashed, tax_period, subsection_code, indicator_to_logical, efile_indicator, amount_to_number or none."}
+    - {name: status,            type: string, nullable: false, description: "mapped; empty (the old column is in the harmonized files and is blank in every row); not_carried (an NCCS column that the CORE does not hold)."}
+    - {name: note,              type: string, nullable: true,  description: "A plain sentence for every row that is not mapped, and for rows that need a caution."}
+
+consumers: []  # none registered yet. Planned: a link from the CORE catalog page (nccs), and the three-way list of names of ADR 0046.
+
+drift_detection:
+  trigger: cron
+  schedule: "0 8 * * MON"
+
+deprecation_window_days: 90
+
+notes: |
+  ## What a reader can rely on
+
+  For every nccs_pre_2012 row with status `mapped`, the producer tested
+  the pairing against the data before the upload: on every tax return
+  that could be matched one for one between the NCCS files and the
+  pre-2012 CORE, the current column holds the old column's value after
+  the change named in `transform`. The folder record gives the number of
+  pairs and values tested. The upload step refuses a list that has no
+  record of passing this test.
+
+  For harmonized_f9 rows, the rows are those of
+  `harmonized/core/dd/HARMONIZED-COLUMN-MAP.csv` (ADR 0056 Decision 6).
+
+  ## What it does not tell a reader
+
+  - Whether a pairing is right in meaning. The test shows where the
+    values are, not whether the old and the current column name the same
+    item. Backlog row 9p records one known wrong pairing (`RETE_BOY`,
+    retained earnings, is held in `net_rent_real`) and the review of the
+    rest.
+  - Where several old columns share one current column, which of them a
+    given return's value came from. The pre-2012 step takes the first
+    filled one in the order of the columns in the NCCS file. The `note`
+    column marks these rows.
+
+  ## Related
+
+  [[0043-legacy-format-compatibility-views]] (amendment of 2026-12-08),
+  [[0056-harmonized-format-compatibility-files]], [[0046-external-soi-harmonization-concordance]].
