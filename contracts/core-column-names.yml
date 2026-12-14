@@ -1,6 +1,6 @@
 # Written 2026-12-09 for ADR 0043, amendment of 2026-12-08.
 #
-# What this is: one list that gives, for each old CORE column name, the
+# What this is: one column name crosswalk. It gives, for each old CORE column name, the
 # column that holds it today. It covers both sets of old names: the
 # original NCCS names of 1989 to 2011 (for example TOTREV) and the F9_
 # names of the harmonized files (for example F9_10_ASSET_TOT_EOY).
@@ -13,7 +13,7 @@
 name: core-column-names
 
 description: >
-  One list of old and new CORE column names. Each row gives one old
+  The CORE column name crosswalk. Each row gives one old
   column name, the form and tax years it applies to, the current CORE
   column that holds its values (or blank when none does), and how the
   value was changed on the way. Published as CSV and parquet with a
@@ -33,9 +33,9 @@ s3:
   versioned_template: "lookups/core-column-names/{version}/core_column_names.csv"  # version = vYYYY_MM, for example v2026_12
   latest_template: lookups/core-column-names/latest/core_column_names.csv
   # Each of the two folders holds four files:
-  #   core_column_names.csv             the list
+  #   core_column_names.csv             the crosswalk
   #   core_column_names.parquet         the same rows
-  #   core_column_names_dictionary.csv  one row per column of the list
+  #   core_column_names_dictionary.csv  one row per column of the crosswalk
   #   _manifest.json                    what the folder holds and what it was made from
 
 cadence:
@@ -43,7 +43,7 @@ cadence:
   notes: >
     Published again only when a pairing changes: a correction to the
     name files in nccs-data-core/data/crosswalks/, or a new upload of the
-    pre-2012 CORE. A changed list gets a new version folder. A published
+    pre-2012 CORE. A changed crosswalk gets a new version folder. A published
     version is never changed (ADR 0042). The `latest` folder is replaced
     with a copy of the newest version.
 
@@ -66,14 +66,14 @@ schema:
     - {name: status,            type: string, nullable: false, description: "mapped; empty (the old column is in the harmonized files and is blank in every row); not_carried (an NCCS column that the CORE does not hold)."}
     - {name: note,              type: string, nullable: true,  description: "A plain sentence for every row that is not mapped, and for rows that need a caution."}
 
-consumers: []  # none registered yet. Planned: a link from the CORE catalog page (nccs), and the three-way list of names of ADR 0046.
+consumers: []  # none registered yet. The CORE catalog page (nccs) links to it. Planned: the three-way list of names of ADR 0046.
 
 drift_detection:
   trigger: cron
   schedule: "0 8 * * MON"
 
 # The days of notice NCCS gives before any change that could break a
-# reader's code. It is not a plan to retire the list: see "How long
+# reader's code. It is not a plan to retire the crosswalk: see "How long
 # NCCS keeps it" below.
 deprecation_window_days: 90
 
@@ -85,7 +85,7 @@ notes: |
   that could be matched one for one between the NCCS files and the
   pre-2012 CORE, the current column holds the old column's value after
   the change named in `transform`. The folder record gives the number of
-  pairs and values tested. The upload step refuses a list that has no
+  pairs and values tested. The upload step refuses a crosswalk that has no
   record of passing this test.
 
   For harmonized_f9 rows, the rows are those of
@@ -93,7 +93,7 @@ notes: |
 
   ## How long NCCS keeps it
 
-  NCCS keeps this list and the old names in it with no end date. People
+  NCCS keeps this crosswalk and the old names in it with no end date. People
   with code or files that use the old names will always need a way to
   the current columns. A new version adds or corrects rows. It does not
   drop an old name.
