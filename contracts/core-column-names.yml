@@ -49,7 +49,7 @@ cadence:
 
 manifest:
   path: lookups/core-column-names/latest/_manifest.json  # the same file is in each version folder
-  schema_version: 2  # ADR 0014 shape, plus a `checks` block: build_passed, value_check_passed, pairs_checked, returns_compared
+  schema_version: 2  # ADR 0014 shape, plus a `checks` block: core_lookup_passed, value_check_passed, pairs_checked, returns_compared
 
 schema:
   source: inline
