@@ -72,6 +72,9 @@ drift_detection:
   trigger: cron
   schedule: "0 8 * * MON"
 
+# The days of notice NCCS gives before any change that could break a
+# reader's code. It is not a plan to retire the list: see "How long
+# NCCS keeps it" below.
 deprecation_window_days: 90
 
 notes: |
@@ -87,6 +90,13 @@ notes: |
 
   For harmonized_f9 rows, the rows are those of
   `harmonized/core/dd/HARMONIZED-COLUMN-MAP.csv` (ADR 0056 Decision 6).
+
+  ## How long NCCS keeps it
+
+  NCCS keeps this list and the old names in it with no end date. People
+  with code or files that use the old names will always need a way to
+  the current columns. A new version adds or corrects rows. It does not
+  drop an old name.
 
   ## What it does not tell a reader
 
