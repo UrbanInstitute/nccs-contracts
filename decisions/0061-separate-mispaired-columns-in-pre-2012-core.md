@@ -8,7 +8,7 @@
 
 ## Context
 
-Fifteen columns in the pre-2012 CORE for charities and nonprofits hold
+Seventeen columns in the pre-2012 CORE for charities and nonprofits hold
 values of a different item. The build pairs each original NCCS column
 with a CORE column. For 21 NCCS columns, the NCCS description says one
 thing and the CORE column name says another.
