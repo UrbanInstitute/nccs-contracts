@@ -64,6 +64,23 @@ filled their place first. With that fixed, `P1RENTN` (net rental income)
 feeds `net_rental_income`. `P1OTHG` (gross sales of other assets) feeds
 `gross_sales_other`. Both are in the 1997 to 1999 nonprofit files.
 
+### The column name crosswalk keeps old code working
+
+NCCS publishes a new version of the column name crosswalk
+([`core-column-names`](../contracts/core-column-names.yml)) together with
+the corrected files. It covers the moves in this record and in ADR 0060.
+
+- **The row for each NCCS column that moves points to its new CORE
+  column.** Code that starts from an NCCS name still finds its values.
+- **A new crosswalk column, `previous_name`, gives the CORE column that
+  held the values before.** Code that uses a CORE name, such as
+  `net_rental_income`, can look up where those values are now. It is
+  blank for rows that did not move.
+- **The earlier version of the crosswalk stays published.** It describes
+  the CORE files as they were before the correction.
+- **The rows for the `F9_` names wait for the answer on the harmonized
+  files** (see "Open question").
+
 ## What the numbers support
 
 **The returns' own arithmetic agrees with the NCCS descriptions.** Two
@@ -80,11 +97,8 @@ sides agree when they are within 2 dollars.
 
 The other pairs rest on the NCCS descriptions only.
 
-**How the counts were made.** They come from the original NCCS files on
-2026-12-16, before repeated returns are removed. They are not counts of
-rows in the published CORE. The tables for each file and the steps to
-repeat them are in
-[`notes/adr-0061-column-pairs-2026-12-16/`](../notes/adr-0061-column-pairs-2026-12-16/).
+The tables for each file, and how the counts were made, are in
+[`notes/adr-0061-column-pairs-2026-12-16/`](../notes/adr-0061-column-pairs-2026-12-16/README.md).
 
 ## Not decided here
 
@@ -134,18 +148,14 @@ charity returns.
 
 ## Open question: the harmonized files
 
-**The maintainer still has to decide what happens to the harmonized
-files.** Some of their columns were filled from the CORE columns above.
-ADR 0060 asks the same question, and one answer should cover both.
+ADR 0060 asks whether to correct the harmonized files once more. The
+answer there covers this record too.
 
 ## Deprecation window
 
-We will not give 90 days of notice, because these are wrong values in
-published files and ADR 0033 allows an exception for that. The harm is
-that a reader gets a different item from the one the column names, such
-as rental expenses in place of net rental income. The files published
-now are copied aside before they are replaced, and the release note
-lists every column that moved.
+There are no 90 days of notice, for the reason ADR 0060 gives. The harm
+here is that a reader gets a different item from the one the column
+names, such as rental expenses in place of net rental income.
 
 ## Follow-up
 
@@ -157,9 +167,12 @@ lists every column that moved.
 4. Before the upload, show the maintainer the counts of rows, returns
    and filled values per column, before and after. Confirm that every
    value that left a column is in its new column.
-5. Publish a new version of the column name crosswalk, update the
-   written agreements `core-legacy` and `core-panel`, and write the
-   release note.
+5. Publish the new crosswalk version in the same release. Before that,
+   check that every old CORE name in the tables above can be looked up
+   in `previous_name`.
+6. Update the written agreements `core-legacy`, `core-panel` and
+   `core-column-names`, and write the release note. The release note
+   links to the crosswalk and does not repeat the list of moves.
 
 ## Outcome
 

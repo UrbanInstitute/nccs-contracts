@@ -1,13 +1,14 @@
 # Counts behind the column pairs in ADR 0061
 
-These two tables show how many values sit in the wrong CORE column, and
-which descriptions the returns' own arithmetic supports.
+How the counts in
+[ADR 0061](../../decisions/0061-separate-mispaired-columns-in-pre-2012-core.md)
+were made.
 
 **Source.** The 46 charity and nonprofit files for 1989 to 2011 in
-`s3://nccsdata/legacy/core/`. The counts were made on 2026-12-16 from
-the copies of those files on the EC2 instance that builds the CORE. The
-copies were not compared with S3 again that day. No published CORE file
-was read, and repeated returns were not removed.
+`s3://nccsdata/legacy/core/`, read on 2026-12-16 from the copies on the
+EC2 instance that builds the CORE. The copies were not compared with S3
+again that day. Repeated returns were not removed, so these are not
+counts of rows in the published CORE.
 
 Empty cells, `NA` and `.` are read as blank.
 
