@@ -10,7 +10,7 @@
 
 Seventeen columns in the pre-2012 CORE for charities and nonprofits hold
 values of a different item. The build pairs each original NCCS column
-with a CORE column. For 21 NCCS columns, the NCCS description says one
+with a CORE column. For 20 NCCS columns, the NCCS description says one
 thing and the CORE column name says another.
 
 For example, `net_rental_income` holds rental expenses for nonprofits in
@@ -37,7 +37,6 @@ from the NCCS column today.
 | `FUNDINC` | Net income from all special events | `net_income_fundraising_events` | `special_events_net_income` (new) | 2,131,311 |
 | `P1SPEVN` | Net income from all special events | `net_income_fundraising_events` | `special_events_net_income` (new) | 275,214 |
 | `RENTEXP` | Rental expenses, real estate and personal property together | `rental_expense_real` | `rental_expenses_total` (new) | 283,675 |
-| `P7ESTRIN` | Net rental income from related activities (see "One description looks wrong") | `rental_expense_real` | `net_rental_income_related` (new) | 46,390 |
 
 ### Columns that hold the wrong item
 
@@ -81,11 +80,6 @@ sides agree when they are within 2 dollars.
 
 The other pairs rest on the NCCS descriptions only.
 
-**One description looks wrong.** NCCS describes `P7ESTRIN` as rental
-expenses. It equals net rental income (`P1RENTN`) on 54.7 percent of
-46,530 returns. It equals rental expenses (`P1RENTE`) on 1.0 percent of
-46,520. So this record treats it as a part of net rental income.
-
 **How the counts were made.** They come from the original NCCS files on
 2026-12-16, before repeated returns are removed. They are not counts of
 rows in the published CORE. The tables for each file and the steps to
@@ -94,8 +88,14 @@ repeat them are in
 
 ## Not decided here
 
-These pairs need a closer look before the rebuild.
+These six pairs need a closer look before the rebuild.
 
+- `P7ESTRIN` feeds `rental_expense_real`, and NCCS describes it as
+  rental expenses. The numbers do not support that. It equals net rental
+  income (`P1RENTN`) on 54.7 percent of 46,530 returns, and rental
+  expenses (`P1RENTE`) on 1.0 percent of 46,520. The form line has to be
+  checked before it gets a new column. It puts 46,390 values other than
+  zero in the CORE column today.
 - `GRREC4` feeds `gross_receipts_admissions_sec509`. Its description
   points to a Schedule A line for section 170.
 - `CashEstimate` feeds `noninterest_cash_eoy`. Its description says only
