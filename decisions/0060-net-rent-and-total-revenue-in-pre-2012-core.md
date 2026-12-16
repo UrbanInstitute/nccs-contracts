@@ -75,11 +75,8 @@ them are more than 10 percent away from that figure.
 | 2005 | 101 | 40 | 65 | 40 |
 | **All six** | **331** | **175** | **224** | **135** |
 
-**How the counts were made.** They come from the original NCCS files on
-2026-12-16, before repeated returns are removed. They are not counts of
-rows in the published CORE. The table for all 25 files and the steps to
-repeat the counts are in
-[`notes/adr-0060-total-revenue-2026-12-16/`](../notes/adr-0060-total-revenue-2026-12-16/).
+The table for all 25 files, and how the counts were made, are in
+[`notes/adr-0060-total-revenue-2026-12-16/`](../notes/adr-0060-total-revenue-2026-12-16/README.md).
 
 ## Limits
 
