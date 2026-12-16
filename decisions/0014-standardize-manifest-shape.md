@@ -1,6 +1,6 @@
 # 0014 — Standardize Manifest Shape Across Producers
 
-- **Status:** Accepted (partially executed 2026-06-03 — see Outcome; amended 2026-10-26 for `inputs.index_coverage`)
+- **Status:** Accepted (partially executed 2026-06-03 — see Outcome; amended 2026-10-26 for `inputs.index_coverage`; amended 2026-12-16 to allow a short record)
 - **Date:** 2026-05-21
 - **Deciders:** sole maintainer
 - **Related:** [[0001-s3-as-contract-surface]], [[0004-cadence-aware-drift-detection]], [[0013-versioned-producer-outputs]]
@@ -372,6 +372,68 @@ a coverage check is a statement about an input.
 **Related.** [[0017-efile-phase-0-vertical-slice]] (the gate itself,
 Outcome addendum of the same date); backlog Z31, Z32; governance
 release-note cutoff line (backlog U2).
+
+## Amendment 2026-12-16: a short record where no program reads the full one
+
+**Decision.** The build record is the file `_manifest.json`.
+
+1. A data set needs the full record only when a named program reads it.
+   The full record is the one under "Schema" above.
+2. Any other data set needs only a short record: `vintage`, `built_at`,
+   `git_sha`, and the `row_count` of each file. The file name and the
+   field names stay the same.
+3. The short record is added when the upload code of a data set next
+   changes for another reason. A missing record is not a project of its
+   own.
+4. The records that exist today stay as they are, and the code that
+   writes them does not change.
+
+A short record looks like this:
+
+```json
+{
+  "vintage": "2026_12",
+  "built_at": "2026-12-08T19:52:19Z",
+  "git_sha": "76df495",
+  "files": {
+    "example.parquet": {"file": "example.parquet", "row_count": 1234567}
+  }
+}
+```
+
+**Why.** This record asked every producer for the full form. On
+2026-12-16 we searched the code of the NCCS repositories and the public
+packages of the Nonprofit Open Data Collective for programs that read a
+build record. These do:
+
+| Data set | What reads the record, and why |
+|---|---|
+| Sector in Brief panel files | The dashboard shows the version and build date, and takes its range of years from `year_counts` |
+| Geocoded Unified BMF | The `panel990` package compares the size of a download with `bytes`. The EIN index build takes its version from it. The upload skips unchanged files |
+| Unified BMF | The upload refuses to replace a dated folder with a different build |
+| BMF lookup tables | The script that copies these tables into the `nccsdata` package compares each file with `sha256`. The upload skips unchanged files |
+| EIN index, and the BMF crosswalks | The upload skips unchanged files |
+| Harmonized CORE, and the saved earlier CORE files | The upload checks the saved copies and updates the folder's record |
+
+We found no reader for the other data sets. For those, the record helps
+only a person who asks which code made a file, and the short form answers
+that.
+
+A record also finds no error unless a program compares it with
+something. From 2026-09-15 to 2026-12-08, `unified/bmf/latest/` held an
+old build with a correct record beside it, and nobody noticed. The
+checks that stop a bad upload protect users more.
+
+**What this means now.** The CORE files in `processed/core/`,
+`processed_legacy/core/` and `processed_merged/core/` have no record
+today. Each gets the short form when its upload code next changes.
+
+**What we give up.** A person cannot use a short record to check that a
+download is complete. If a program later needs that, the data set moves
+to the full record.
+
+**Option not chosen.** We could remove the records that nothing reads.
+They cost almost nothing to write, and an outside user may rely on one.
 
 ## Consequences
 

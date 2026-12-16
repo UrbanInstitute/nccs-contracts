@@ -71,7 +71,7 @@ cadence:
     contract publication.
 
 manifest:
-  path: null  # same gap as core-990 and core-legacy; address per ADR 0014
+  path: null  # no build record yet. The short form is added when the upload code next changes (ADR 0014, amendment of 2026-12-16)
   schema_version: 1
 
 schema:
@@ -115,8 +115,7 @@ notes: |
 
   ## Open items
 
-  1. **No `_manifest.json`.** Same gap as the rest of the core
-     surface; address per [[0014-standardize-manifest-shape]].
+  1. **No `_manifest.json`.** See `manifest:` above.
   2. **No vintage subdirectories.** Migrate per
      [[0013-versioned-producer-outputs]] in lockstep with core-990
      and core-legacy.
