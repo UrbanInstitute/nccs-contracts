@@ -66,7 +66,7 @@ cadence:
     s3://nccsdata/legacy/core/ does not change.
 
 manifest:
-  path: null  # same gap as core-990; address per ADR 0014
+  path: null  # no build record yet. The short form is added when the upload code next changes (ADR 0014, amendment of 2026-12-16)
   schema_version: 1
 
 schema:
@@ -94,8 +94,7 @@ notes: |
 
   ## Open items
 
-  1. **No `_manifest.json`.** Same gap as the rest of the BMF and
-     core surface; address per [[0014-standardize-manifest-shape]].
+  1. **No `_manifest.json`.** See `manifest:` above.
   2. **No vintage subdirectories.** Re-runs of the legacy pipeline
      overwrite in place. Lower urgency than core-990 (legacy
      pipeline is rarely re-run) but should converge with the rest

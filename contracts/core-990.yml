@@ -50,7 +50,7 @@ cadence:
     intervening schema fixes update existing year/form CSVs in place.
 
 manifest:
-  path: null  # producer does NOT emit a contract-standard _manifest.json today; flagged under ADR 0014
+  path: null  # no build record yet. The short form is added when the upload code next changes (ADR 0014, amendment of 2026-12-16)
   schema_version: 1
 
 schema:
@@ -100,9 +100,7 @@ notes: |
 
   ## Open items
 
-  1. **No `_manifest.json`.** Same gap as [[unified-bmf-geocoded]] et al.
-     ([[unified-bmf]] closed it 2026-06-30 per ADR 0037); address per
-     [[0014-standardize-manifest-shape]].
+  1. **No `_manifest.json`.** See `manifest:` above.
   2. **No vintage subdirectories.** Producer overwrites
      `processed/core/{tax_year}/{form}/...` on each run. Migrate
      per [[0013-versioned-producer-outputs]].

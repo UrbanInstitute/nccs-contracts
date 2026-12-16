@@ -58,9 +58,9 @@ Every producer publishes the same shape:
 - **Manifest.** `_manifest.json` co-located with the artifact, in the
   standard ADR 0014 shape (`vintage`, `built_at` UTC, `git_sha`,
   `inputs[]`, and per-file `sha256`/`bytes`/`row_count`/`columns[]`).
-  Reference implementation: nccs-data-bmf `R/manifest.R`. Live for
-  `bmf-lookups` (2026-06-03); rolling out to the other producers. The
-  older `MANIFEST.json` name is dual-written through a 90-day window.
+  Reference implementation: nccs-data-bmf `R/manifest.R`. A data set
+  whose record no program reads needs only the short form (ADR 0014,
+  amendment of 2026-12-16).
 - **Versioned URL + `_latest` pointer.** Consumers pin a version;
   applications that always want the freshest data can reference the
   `_latest` alias.
