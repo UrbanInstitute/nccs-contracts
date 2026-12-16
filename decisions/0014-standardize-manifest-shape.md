@@ -411,7 +411,7 @@ build record. These do:
 | Sector in Brief panel files | The dashboard shows the version and build date, and takes its range of years from `year_counts` |
 | Geocoded Unified BMF | The `panel990` package compares the size of a download with `bytes`. The EIN index build takes its version from it. The upload skips unchanged files |
 | Unified BMF | The upload refuses to replace a dated folder with a different build |
-| BMF lookup tables | The `nccsdata` package compares each download with `sha256`. The upload skips unchanged files |
+| BMF lookup tables | The script that copies these tables into the `nccsdata` package compares each file with `sha256`. The upload skips unchanged files |
 | EIN index, and the BMF crosswalks | The upload skips unchanged files |
 | Harmonized CORE, and the saved earlier CORE files | The upload checks the saved copies and updates the folder's record |
 
