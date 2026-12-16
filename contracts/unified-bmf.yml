@@ -35,7 +35,7 @@ description: >
 
 producer:
   repo: UrbanInstitute/nccs-data-bmf
-  publish_path: R/master_bmf_builder.R  # build; publish/supersession orchestrated by R/run_master_pipeline.R (UNIFIED_S3_PREFIX / UNIFIED_STEM)
+  publish_path: R/publish_unified_bmf.R  # sends each build to S3 (nccs-data-bmf PR #75). The build itself is R/master_bmf_builder.R, run by R/run_master_pipeline.R
 
 format: parquet  # CSV mirror also published; parquet is canonical
 compression: zstd  # master_bmf_builder.R COPY ... (FORMAT 'parquet', COMPRESSION 'zstd')
@@ -51,24 +51,24 @@ s3:
   # the retiring master/bmf/ and to bmf_master/bmf_unified). RESOLVED: the
   # producer set UNIFIED_S3_PREFIX="unified/bmf/" (commit 11380a2) and published
   # 2026-07-01. The stem (UNIFIED_STEM="bmf_unified") matched from the start.
-  key_prefix: unified/bmf/latest/  # ADR 0042: stable always-current mirror (consumer-facing); flat unified/bmf/ keys remain live as deprecated aliases through the 90-day window from 2026-07-26
-  # INTERIM: flat publish now (no {vintage}/ subdir, no latest/ mirror). The
-  # versioned subdir + latest/ mirror is deferred to the in-flight ADR 0013
-  # versioning work, which migrates this and unified-bmf-geocoded in lockstep
-  # (see Open item #2). Vintage is carried in the manifest meanwhile.
-  versioned_template: unified/bmf/v{YYYY_MM}/bmf_unified.parquet  # ADR 0042 (un-defers ADR 0013): permanent per-build vintages, parquet-only per Decision A; first versioned publish v2026_07 (2026-07-26)
-  latest_template: unified/bmf/bmf_unified.parquet  # INTERIM flat root; becomes unified/bmf/latest/ mirror under ADR 0013
-  # Co-located sub-artifacts at the same prefix (written by
-  # run_master_pipeline.R Phase 6 / write_master_outputs()), confirmed live on
-  # S3 at 2026-07-01 publish (vintage 2026_07, git_sha 11380a2):
-  #   unified/bmf/bmf_unified.parquet                 — canonical artifact (486,314,706 bytes)
-  #   unified/bmf/bmf_unified.csv                      — CSV mirror (2,973,363,906 bytes)
-  #   unified/bmf/bmf_unified_data_dictionary.csv      — column metadata
-  #   unified/bmf/bmf_unified_quality_report.json      — validation metrics
-  #   unified/bmf/bmf_unified_quality_report.html      — rendered report, conditional on file existing
-  #   unified/bmf/_manifest.json                       — ADR 0014 per-build manifest (closes Open item #1)
+  key_prefix: unified/bmf/latest/  # the folder readers should use (ADR 0042)
+  versioned_template: unified/bmf/v{YYYY_MM}/bmf_unified.parquet  # kept for good, and never replaced with a different build (ADR 0042)
+  latest_template: unified/bmf/latest/bmf_unified.parquet
+  # Every build goes to three folders. The same files sit in latest/ and in
+  # the main folder, unified/bmf/. The dated folder leaves out the two marked
+  # files, to save space (ADR 0042 Decision A).
+  #   bmf_unified.parquet               the main data file
+  #   bmf_unified.csv                   the same data as a CSV (not in the dated folder)
+  #   bmf_unified_data_dictionary.csv   column descriptions
+  #   bmf_unified_quality_report.json   results of the checks
+  #   bmf_unified_quality_report.html   the same report as a page (not in the dated folder)
+  #   _manifest.json                    build record (ADR 0014)
   #
-  # Row count (per manifest + quality report): 3,687,435 unique EINs
+  # The main folder is the older address of the newest build. Its 90 days of
+  # notice ran from 2026-07-26. The build still writes to it, and nobody has
+  # decided yet when that stops.
+  #
+  # Row count at the first publish, 2026-07-01: 3,687,435 unique EINs
   # (total_rows == distinct_eins, the hard gate, holds) from 118 source files
   # across 114 vintages (2,208,124 current-pipeline + 1,479,311 legacy-pipeline
   # rows; year range 1989-2026).
@@ -96,11 +96,11 @@ cadence:
   notes: "Rebuilt when new BMF vintages drop in processed/bmf/."
 
 manifest:
-  path: unified/bmf/_manifest.json  # RESOLVED (Open item #1): write_master_outputs() now emits an ADR 0014 manifest via R/manifest.R (commit, input hashes, row counts, columns) — nccs-data-bmf PR #28; live and verified 2026-07-01
+  path: unified/bmf/latest/_manifest.json  # the build record; each of the three folders has one. Made by write_master_outputs() with R/manifest.R
   schema_version: 2  # 2 = ADR 0014 standard shape (was 1 = no manifest emitted)
 
 schema:
-  source: unified/bmf/bmf_unified_data_dictionary.csv  # co-located dictionary regenerated each run by write_master_outputs()
+  source: unified/bmf/latest/bmf_unified_data_dictionary.csv  # co-located dictionary regenerated each run by write_master_outputs()
   # Schema is by-reference (the regenerated dictionary), not an inline column
   # list. ADR 0036 additive columns, derived from the unchanged dashed `ein`:
   #   ein_prefixed  string  'ein-' + ein  (ein-XX-XXXXXXX; R/ein.R::ein_to_prefixed, SQL 'ein-' || ein)
@@ -239,14 +239,7 @@ notes: |
      this contract — the Unified BMF is published. (Emission is guarded
      `if (exists("write_manifest"))`; the pipeline sources manifest.R, so it is
      present in normal runs.)
-  2. **No vintage subdirectories (still open; now the INTERIM-flat unified path).**
-     The producer publishes flat at `unified/bmf/bmf_unified.parquet` rather than
-     `unified/bmf/{YYYY_MM}/...` with a `latest/` mirror. Consumers pinning a specific
-     vintage have no canonical URL. Migration is the in-flight ADR 0013 versioning
-     work (dual-write versioned subdir + `latest/`, move pins, drop the flat root),
-     done in lockstep with unified-bmf-geocoded. ADR 0037 §5 deferred the unified
-     layout to exactly this work; flat-now is the interim. Vintage carried in the
-     manifest meanwhile.
+  2. **Dated folders and `latest/`: RESOLVED 2026-12-16.** See the s3: block.
   3. **External consumers TBD.** The `consumers` list names the internal
      geocoding workflow, the website BMF catalog (**RECONCILED 2026-07-01**,
      see below), and the remaining known notify-list (nccsdata,
