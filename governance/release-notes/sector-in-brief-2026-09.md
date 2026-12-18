@@ -21,7 +21,7 @@ The dashboard's figures now come from the December 2026 BMF and the CORE files a
 | Foundation grants | 360,719 | 424,454 | 1992 falls 0.5% and 1996 falls 1.7%. Other years unchanged |
 | Government grants | 260,176 | 266,408 | Unchanged |
 | Program-related investments | 59,724 | 61,289 | Unchanged |
-| Donor-advised funds | 616,654 | 635,160 | Dollar amounts unchanged. The number of funds in 2022 rises 6.6% (see below) |
+| Donor-advised funds | 616,654 | 635,160 | Dollar amounts unchanged. The number of funds in 2022 rises 6.6% (see the known limits) |
 
 - **Finances for 1989 to 2011 are lower, and 1999 is higher.** Total revenue falls by between 1.3% (2011) and 31.9% (1998) a year, and rises 95.9% for 1999. Total expenses change in the same way. The cause is the CORE correction of 2026-12-07. The corrected files count each return once, where the yearly files repeated some. They also put the 1999 returns that had wrong period ends back in tax year 1999. Version 2026.08 showed total revenue of $1,431 billion for 1998 and $529 billion for 1999. Version 2026.09 shows $974 billion for 1998, $1,036 billion for 1999 and $1,108 billion for 2000. See the release note `core-corrections-2026-12.md`.
 - **Hospitals and universities are counted in their own subsectors.** For 2025, hospitals go from 549 to 5,688 and universities from 636 to 3,632. Version 2026.08 counted these organizations in the general health and education subsectors. The cause is the NTEE correction of September 2026 (ADR 0048).
@@ -30,7 +30,7 @@ The dashboard's figures now come from the December 2026 BMF and the CORE files a
 
 **Known limits of this version:**
 
-- **The number of donor-advised funds includes values that organizations reported in error.** One organization in Hawaii reports 8,561,935 funds, one in Delaware 7,823,222 and one in Texas 2,963,545. NCCS publishes the values as filed. The Texas organization is new to this version and causes the whole 2022 rise. The Hawaii and Delaware values were in version 2026.08 too. The dollar amounts for donor-advised funds are not affected.
+- **The number of donor-advised funds is mostly made of values that organizations reported in error. Do not use it as a count of funds.** Some organizations enter a dollar amount, or another wrong value, as their number of funds. In the four source files, 37 returns report more than one million funds each. They make up 62% to 71% of each year's total, and the 2022 total is 47.9 million funds. The largest are one organization in Hawaii (8,561,935 funds in 2022, equal to its reported dollar value) and one in Delaware (7,823,222). NCCS publishes the values as filed. One organization in Texas (2,963,545 funds) is new to this version and causes the 2022 rise. The same kind of value was in version 2026.08. The dollar amounts for donor-advised funds are not affected. From the next build, the build lists these returns (`sector-in-brief-data` #10). What to do with the values is not yet decided.
 - **Total revenue before 2012 will change once more.** A further correction to how pre-2012 total revenue is built is proposed (ADR 0060) and not yet decided. A later version will carry it.
 
 **What does not change:**
