@@ -42,7 +42,7 @@ s3:
   # geocoding/bmf-master/ -> geocoding/unified-bmf/, mirroring ADR 0037's
   # master/bmf/ -> unified/bmf/ swap. Stem swaps bmf_master_geocoded ->
   # bmf_unified_geocoded.
-  key_prefix: geocoding/unified-bmf/latest/  # ADR 0042: stable always-current mirror; merged/ remains the rolling build key and bmf-master the ADR 0039 dual-write alias through their windows
+  key_prefix: geocoding/unified-bmf/latest/  # ADR 0042: stable always-current mirror; merged/ remains the rolling build key. The build stopped writing the pre-rename folder geocoding/bmf-master/merged/ in December 2026 (nccs-data-bmf PR #79); that folder keeps the 2026_12 file
   versioned_template: geocoding/unified-bmf/v{YYYY_MM}/bmf_unified_geocoded.parquet  # ADR 0042: permanent per-build vintages (parquet-only per Decision A); first versioned publish v2026_07 (2026-07-26)
   latest_template: geocoding/unified-bmf/latest/bmf_unified_geocoded.parquet  # corrected 2026-09-16: latest/ is the folder readers should use. merged/ is the working folder the pipeline writes to while it builds; it is not meant for readers
   # Co-located sub-artifacts at the same prefix (written by
@@ -72,6 +72,10 @@ s3:
   # geocoding/bmf-master/ (+ old state marts under master/bmf/state_marts/)
   # stay live for 90 days from the publish date, then the old paths move to
   # the retained, reachable archive — never deleted, never a silent move.
+  # 2026-12-18: the 90 days ended on 2026-09-30. The last build that wrote
+  # geocoding/bmf-master/merged/ is 2026_12; the files are still there and
+  # have not been moved to the archive. sector-in-brief-data reads latest/
+  # from its version 2026.09.
 
 cadence:
   type: on-change
