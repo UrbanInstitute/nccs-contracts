@@ -80,6 +80,32 @@ Two reviewers each profiled the source files and proposed a rule
 separately, then compared the 76 returns on which their rules differed
 for 2021 to 2023. This rule follows the outcome of that comparison.
 
+## Checks before publishing
+
+The new version changes two things at once, the rule and the source
+release. Each is checked alone, so that one cannot hide the other.
+
+1. **The rule alone.** Build the panel twice from the October 2026
+   release: once with the rule, once with every count as filed
+   (`num_dafs_as_filed`). Expected result: `Total Contributions`,
+   `Total Grants`, `Total Value`, `Has DAF` and the number of rows are
+   equal in every row. Only `Number of DAFs` differs, and its yearly
+   totals match the table above.
+2. **The source release alone.** Build the panel with every count as
+   filed from the October 2025 release and from the October 2026
+   release. Expected result: 2021 has the same returns and totals; 2022
+   differs by 15 returns;
+   2023 gains 437 returns and its `Total Value` rises to about $329.9
+   billion.
+3. **The published files.** Compare the new version with version
+   2026.10, panel by panel: rows, columns, filled values in each column
+   and yearly totals (operating rule 1). Expected result: only
+   `daf.parquet` differs, and every value that goes blank is a blanked
+   fund count on the list.
+4. **The dashboard.** With version 2026.11 and no limit, the fund count
+   panel for 2022 shows the row that holds Fidelity Charitable, with
+   more than 190,000 funds.
+
 ## Limits
 
 - **The kept count is not a certified total.** Nobody has checked the
